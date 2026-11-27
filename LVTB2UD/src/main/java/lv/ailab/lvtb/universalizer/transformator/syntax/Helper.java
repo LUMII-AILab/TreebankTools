@@ -27,9 +27,9 @@ public class Helper
 					"\"%s\" with ID \"%s\" has multiple \"%s\".",
 					xType, phraseNodeId, prepRole));
 		String prepLemma = null;
-		if (preps.size() > 0) // One weird case of reduced conjunction has no conjs in xSimile.
+		if (!preps.isEmpty()) // One weird case of reduced conjunction has no conjs in xSimile.
 		{
-			PmlANode prep = preps.get(0);
+			PmlANode prep = preps.getFirst();
 			PmlMNode morpho = prep.getM();
 			StringBuilder combinedPrepLemma = null;
 			// If there is no morphology, but there is an xFunctor or coordination,
@@ -65,7 +65,7 @@ public class Helper
 					}
 				}
 			}
-			if (combinedPrepLemma != null && (combinedPrepLemma.length() > 0))
+			if (combinedPrepLemma != null && (!combinedPrepLemma.isEmpty()))
 				prepLemma = combinedPrepLemma.toString();
 			else if (morpho != null) prepLemma = morpho.getLemma();
 

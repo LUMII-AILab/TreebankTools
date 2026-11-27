@@ -22,14 +22,13 @@ public enum LvtbFormChange
 	public static LvtbFormChange fromString(String value)
 	{
 		if (value == null) return null;
-		switch (value)
-		{
-			case "insert": return INSERT;
-			case "punct": return PUNCT;
-			case "spacing": return SPACING;
-			case "spell": return SPELL;
-			case "union": return UNION;
-			default: return null;
-		}
+		return switch (value) {
+			case "insert" -> INSERT;
+			case "punct" -> PUNCT;
+			case "spacing" -> SPACING;
+			case "spell" -> SPELL;
+			case "union" -> UNION;
+			default -> null;
+		};
 	}
 }

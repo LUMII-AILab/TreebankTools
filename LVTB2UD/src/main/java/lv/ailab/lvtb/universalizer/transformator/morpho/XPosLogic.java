@@ -29,9 +29,9 @@ public class XPosLogic
 	 */
 	public static String getXpostag (String lvtbTag, String ending)
 	{
-		if (lvtbTag == null || lvtbTag.length() < 1 || lvtbTag.matches("N/[Aa]"))
+		if (lvtbTag == null || lvtbTag.isEmpty() || lvtbTag.matches("N/[Aa]"))
 			return "_";
-		if (ending == null || ending.length() < 1) return lvtbTag.trim();
+		if (ending == null || ending.isEmpty()) return lvtbTag.trim();
 		else return (lvtbTag + ending).trim();
 	}
 }

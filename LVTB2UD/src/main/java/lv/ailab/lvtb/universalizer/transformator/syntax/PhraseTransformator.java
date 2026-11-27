@@ -201,7 +201,7 @@ public class PhraseTransformator
 		// Find the structure root.
 		List<PmlANode> basElems = pmcNode.getChildren(LvtbRoles.BASELEM);
 		PmlANode newRoot = null;
-		if (basElems != null && basElems.size() > 0)
+		if (basElems != null && !basElems.isEmpty())
 			newRoot = PmlANodeListUtils.getFirstByDeepOrd(basElems);
 		if (newRoot == null)
 		{
@@ -219,28 +219,28 @@ public class PhraseTransformator
 			ArrayList<PmlANode> sortedChildren = PmlANodeListUtils.asOrderedList(children);
 			ArrayList<PmlANode> rootChildren = new ArrayList<>();
 			// If utter starts with punct, they are going to be root children.
-			while (sortedChildren.size() > 0)
+			while (!sortedChildren.isEmpty())
 			{
-				String role = sortedChildren.get(0).getRole();
+				String role = sortedChildren.getFirst().getRole();
 				if (role.equals(LvtbRoles.PUNCT))
-					rootChildren.add(sortedChildren.remove(0));
+					rootChildren.add(sortedChildren.removeFirst());
 				else break;
 			}
 			// First "clause" until punctuation is going to be root children.
-			while (sortedChildren.size() > 0)
+			while (!sortedChildren.isEmpty())
 			{
-				String role = sortedChildren.get(0).getRole();
+				String role = sortedChildren.getFirst().getRole();
 				if (!role.equals(LvtbRoles.PUNCT))
-					rootChildren.add(sortedChildren.remove(0));
+					rootChildren.add(sortedChildren.removeFirst());
 				else break;
 			}
 			// Last punctuation also is going to be root children.
 			LinkedList<PmlANode> lastPunct = new LinkedList<>();
-			while (sortedChildren.size() > 0)
+			while (!sortedChildren.isEmpty())
 			{
-				String role = sortedChildren.get(sortedChildren.size()-1).getRole();
+				String role = sortedChildren.getLast().getRole();
 				if (role.equals(LvtbRoles.PUNCT))
-					lastPunct.push(sortedChildren.remove(sortedChildren.size()-1));
+					lastPunct.push(sortedChildren.removeLast());
 				else break;
 			}
 			rootChildren.addAll(lastPunct);
@@ -248,20 +248,20 @@ public class PhraseTransformator
 					params.PROPAGATE_CONJUNCTS, params.NO_EDEP_DUPLICATES);
 
 			// now let's process what is left
-			while (sortedChildren.size() > 0)
+			while (!sortedChildren.isEmpty())
 			{
 				ArrayList<PmlANode> nextPart = new ArrayList<>();
 				PmlANode subroot = null;
 
 				// find next stop
-				while (sortedChildren.size() > 0)
+				while (!sortedChildren.isEmpty())
 				{
-					String role = sortedChildren.get(0).getRole();
-					if (role.equals(LvtbRoles.PUNCT) && nextPart.size() > 0)
+					String role = sortedChildren.getFirst().getRole();
+					if (role.equals(LvtbRoles.PUNCT) && !nextPart.isEmpty())
 						break;
 					else if (role.equals(LvtbRoles.BASELEM) && subroot == null)
-						subroot = sortedChildren.get(0);
-					nextPart.add(sortedChildren.remove(0));
+						subroot = sortedChildren.getFirst();
+					nextPart.add(sortedChildren.removeFirst());
 				}
 
 				if (subroot == null)
@@ -322,13 +322,13 @@ public class PhraseTransformator
 		ArrayList<PmlANode> sortedChildren = PmlANodeListUtils.asOrderedList(children);
 
 		// No semicolons => process as ordinary coordination.
-		if (semicolons.size() < 1)
+		if (semicolons.isEmpty())
 			return coordPartsChildListToUD(sortedChildren, coordNode);
 
 		// If semicolon(s) is (are) present, split on semicolon and then process
 		// each part as ordinary coordination.
 		ArrayList<PmlANode> sortedSemicolons = PmlANodeListUtils.asOrderedList(semicolons);
-		int semicolonOrd = sortedSemicolons.get(0).getOrd();
+		int semicolonOrd = sortedSemicolons.getFirst().getOrd();
 		PmlANode newRoot = coordPartsChildListToUD(
 				PmlANodeListUtils.ordSplice(sortedChildren, 0, semicolonOrd),
 				coordNode);
@@ -403,9 +403,9 @@ public class PhraseTransformator
 				StandardLogger.l.doInsentenceWarning(String.format(
 						"Sentence \"%s\" has no \"%s\" in \"%s\".",
 						s.id, LvtbRoles.CRDPART, coordNode.getPhraseType()));
-				if (sortedNodes.get(0) != null )
+				if (sortedNodes.getFirst() != null )
 				{
-					newRoot = sortedNodes.get(0);
+					newRoot = sortedNodes.getFirst();
 					s.relinkAllConstituents(newRoot, sortedNodes, coordNode,
 							params.PROPAGATE_CONJUNCTS, params.NO_EDEP_DUPLICATES);
 				}
@@ -491,7 +491,7 @@ public class PhraseTransformator
 					String tag = basElem.getAnyTag();
 					if (tag.matches("(a|ya|v..pd).*")) adjs.add(basElem);
 				}
-				if (adjs.size() < 1)
+				if (adjs.isEmpty())
 				{
 					StandardLogger.l.doInsentenceWarning(String.format(
 							"\"%s\" in sentence \"%s\" has no adjective \"%s\".",
@@ -523,7 +523,7 @@ public class PhraseTransformator
 					if (isNumeral && tag.matches("(mc|xn).*")) potSubroot.add(basElem);
 					else if (!isNumeral && tag.matches("p.*"))potSubroot.add(basElem);
 				}
-				if (potSubroot.size() < 1)
+				if (potSubroot.isEmpty())
 				{
 					StandardLogger.l.doInsentenceWarning(String.format(
 							"\"%s\" in sentence \"%s\" has no %s \"%s\".",
@@ -553,7 +553,7 @@ public class PhraseTransformator
 						noPrepBases.add(basElem);
 				}
 
-				if (noPrepBases.size() < 1)
+				if (noPrepBases.isEmpty())
 				{
 					StandardLogger.l.doInsentenceWarning(String.format(
 							"\"%s\" in sentence \"%s\" has no \"%s\" without \"%s\".",
@@ -583,7 +583,7 @@ public class PhraseTransformator
 						noSimBases.add(basElem);
 				}
 
-				if (noSimBases.size() < 1)
+				if (noSimBases.isEmpty())
 				{
 					StandardLogger.l.doInsentenceWarning(String.format(
 							"\"%s\" in sentence \"%s\" has no \"%s\" without \"%s\".",
@@ -648,11 +648,11 @@ public class PhraseTransformator
 	{
 		List<PmlANode> children = xNode.getChildren();
 		PmlANode result;
-		if (children.size() == 1) result = children.get(0);
+		if (children.size() == 1) result = children.getFirst();
 		else
 		{
 			List<PmlANode> mods = xNode.getChildren(LvtbRoles.MOD);
-			if (mods == null || mods.size() < 1)
+			if (mods == null || mods.isEmpty())
 				result = noModXPredToUD(xNode);
 			else result = modXPredToUD(xNode);
 		}

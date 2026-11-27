@@ -1,5 +1,7 @@
 package lv.ailab.lvtb.universalizer.conllu;
 
+import lv.ailab.lvtb.universalizer.pml.utils.MorphoTagUtils;
+
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
@@ -127,10 +129,7 @@ public enum UDv2Feat
 	public static String tagToCaseString(String tag)
 	{
 		if (tag == null) return null;
-		Matcher m = Pattern.compile("([na]...|[mp]....|v..p...)(.).*").matcher(tag);
-		String caseLetter = null;
-		if (m.matches()) caseLetter = m.group(2);
-		return UDv2Feat.caseLetterToLCString(caseLetter);
+		return UDv2Feat.caseLetterToLCString(MorphoTagUtils.getCaseLetterFromTag(tag));
 	}
 
 	public static UDv2Feat uposToExtPos (UDv2PosTag upos)

@@ -46,7 +46,7 @@ public class PmlANodeListUtils
 	public static <N extends PmlANode> N getFirstByDescOrd(List<N> nodes)
 	{
 		if (nodes == null) return null;
-		if (nodes.size() == 1) return nodes.get(0);
+		if (nodes.size() == 1) return nodes.getFirst();
 		int smallestOrd = Integer.MAX_VALUE;
 		N bestNode = null;
 		for (N node : nodes)
@@ -69,7 +69,7 @@ public class PmlANodeListUtils
 	public static <N extends PmlANode> N getLastByDescOrd(List<N> nodes)
 	{
 		if (nodes == null) return null;
-		if (nodes.size() == 1) return nodes.get(0);
+		if (nodes.size() == 1) return nodes.getFirst();
 		int biggestOrd = Integer.MIN_VALUE;
 		N bestNode = null;
 		for (N node : nodes)
@@ -92,7 +92,7 @@ public class PmlANodeListUtils
 	public static <N extends PmlANode> N getLastByDeepOrd(List<N> nodes)
 	{
 		if (nodes == null) return null;
-		if (nodes.size() == 1) return nodes.get(0);
+		if (nodes.size() == 1) return nodes.getFirst();
 		int biggestOrd = Integer.MIN_VALUE;
 		N bestNode = null;
 		for (N node : nodes)
@@ -116,7 +116,7 @@ public class PmlANodeListUtils
 	public static <N extends PmlANode> N getFirstByDeepOrd(List<N> nodes)
 	{
 		if (nodes == null) return null;
-		if (nodes.size() == 1) return nodes.get(0);
+		if (nodes.size() == 1) return nodes.getFirst();
 		int smallestOrd = Integer.MAX_VALUE;
 		N bestNode = null;
 		for (N node : nodes)

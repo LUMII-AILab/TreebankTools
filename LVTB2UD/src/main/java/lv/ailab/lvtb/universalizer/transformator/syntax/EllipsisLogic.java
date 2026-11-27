@@ -60,7 +60,7 @@ public class EllipsisLogic
 
 		// Rules for parents with only one child.
 		if (children.size() == 1)
-			return Tuple.of(children.get(0), false);
+			return Tuple.of(children.getFirst(), false);
 
 		return null;
 	}

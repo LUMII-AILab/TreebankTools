@@ -358,11 +358,11 @@ public class Token
 		res.append(getFirstColumn());
 		// 2
 		res.append("\t");
-		if (form == null || form.length() < 1) res.append("_");
+		if (form == null || form.isEmpty()) res.append("_");
 		else res.append(form);
 		// 3
 		res.append("\t");
-		if (lemma == null || lemma.length() < 1) res.append("_");
+		if (lemma == null || lemma.isEmpty()) res.append("_");
 		else res.append(lemma);
 		// 4
 		res.append("\t");
@@ -370,11 +370,11 @@ public class Token
 		else res.append(upostag);
 		// 5
 		res.append("\t");
-		if (xpostag == null || xpostag.length() < 1) res.append("_");
+		if (xpostag == null || xpostag.isEmpty()) res.append("_");
 		else res.append(xpostag);
 		// 6
 		res.append("\t");
-		if (feats == null || feats.size() < 1) res.append("_");
+		if (feats == null || feats.isEmpty()) res.append("_");
 		else
 		{
 			HashMap<String, HashSet<String>> compact = UDv2Feat.toMap(feats);
@@ -393,7 +393,7 @@ public class Token
 		else res.append(deprel);
 		// 9
 		res.append("\t");
-		if (deps == null || deps.size() < 1) res.append("_");
+		if (deps == null || deps.isEmpty()) res.append("_");
 		else {
 
 			res.append(deps.stream().sorted(Comparator.comparingDouble(d -> d.sortValue))
@@ -402,7 +402,7 @@ public class Token
 		}
 		// 10
 		res.append("\t");
-		if (misc == null|| misc.size() < 1) res.append("_");
+		if (misc == null|| misc.isEmpty()) res.append("_");
 		else
 		{
 			//res.append(misc);

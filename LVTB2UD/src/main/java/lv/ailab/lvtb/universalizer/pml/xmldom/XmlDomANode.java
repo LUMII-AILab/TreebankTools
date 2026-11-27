@@ -210,17 +210,17 @@ public class XmlDomANode implements PmlANode
 			if (!isPhraseNode())
 			{
 				String tag = XPathEngine.get().evaluate("./m.rf/tag", domNode);
-				if (tag != null && tag.length() > 0) return tag;
+				if (tag != null && !tag.isEmpty()) return tag;
 				tag = getReduction();
 				if (tag != null && tag.contains("("))
 					tag = tag.substring(0, tag.indexOf("(")).trim();
-				if (tag != null && tag.length() > 0) return tag;
+				if (tag != null && !tag.isEmpty()) return tag;
 				phraseNode = getPhraseNode().domNode;
 			} else phraseNode = domNode;
 
 			if (phraseNode == null) return null;
 			String tag = XPathEngine.get().evaluate("./tag", phraseNode);
-			if (tag != null && tag.length() > 0) return tag;
+			if (tag != null && !tag.isEmpty()) return tag;
 
 			NodeList baseParts = (NodeList) XPathEngine.get().evaluate(
 					"./children/node[role='" + LvtbRoles.PRED + "']",
@@ -260,7 +260,7 @@ public class XmlDomANode implements PmlANode
 		{
 			Node morpho =  (Node) XPathEngine.get().evaluate(
 				"./m.rf", domNode, XPathConstants.NODE);
-			return (morpho == null && reduction != null && reduction.length() > 0);
+			return (morpho == null && reduction != null && !reduction.isEmpty());
 		} catch (XPathExpressionException e)
 		{
 			throw new IllegalArgumentException(e);
@@ -356,7 +356,7 @@ public class XmlDomANode implements PmlANode
 		{
 			String ordStr = XPathEngine.get().evaluate("./ord", domNode);
 			int ord = 0;
-			if (ordStr != null && ordStr.length() > 0)
+			if (ordStr != null && !ordStr.isEmpty())
 				ord = Integer.parseInt(ordStr);
 			return ord;
 		}
@@ -385,7 +385,7 @@ public class XmlDomANode implements PmlANode
 		if (phrase != null) children.add(phrase);
 		else if (this.isPhraseNode() || this.isPureReductionNode())
 			children.addAll(getChildren());
-		if (children.size() < 1) return 0;
+		if (children.isEmpty()) return 0;
 		int smallestOrd = 0;
 		for (PmlANode child : children)
 		{
@@ -912,8 +912,8 @@ public class XmlDomANode implements PmlANode
 				tagNode.removeChild(tagNode.getFirstChild());
 			//if (tag != null && !tag.isEmpty())
 			//{
-				tagNode.appendChild(domNode.getOwnerDocument().createTextNode(newRedField));
-				domNode.appendChild(tagNode);
+			tagNode.appendChild(domNode.getOwnerDocument().createTextNode(newRedField));
+			domNode.appendChild(tagNode);
 			//}
 			return true;
 		} catch (XPathExpressionException e)
@@ -944,8 +944,8 @@ public class XmlDomANode implements PmlANode
 				tagNode.removeChild(tagNode.getFirstChild());
 			//if (form != null && !form.isEmpty())
 			//{
-				tagNode.appendChild(domNode.getOwnerDocument().createTextNode(newRedField));
-				domNode.appendChild(tagNode);
+			tagNode.appendChild(domNode.getOwnerDocument().createTextNode(newRedField));
+			domNode.appendChild(tagNode);
 			//}
 			return true;
 		} catch (XPathExpressionException e)
