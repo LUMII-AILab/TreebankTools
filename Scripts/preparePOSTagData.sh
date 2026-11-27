@@ -12,7 +12,7 @@ taggerFolder="../../LVTagger"
 updateLVTagger=false # LVTagger is obsolete and is not updated anymore
 
 # We'll use the Treebank/Merged folder as the temporary location for merging all the data
-pmlFolder="../../Treebank/Merged"
+pmlFolder="data"
 rm -rf $pmlFolder
 mkdir $pmlFolder
 mkdir $pmlFolder/dev
