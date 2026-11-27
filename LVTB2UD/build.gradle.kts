@@ -4,5 +4,5 @@ plugins {
 }
 
 dependencies {
-    implementation("lv.ailab.morphology:morphology:latest.release")
+    implementation("lv.ailab.morphology:morphology:latest.integration")
 }

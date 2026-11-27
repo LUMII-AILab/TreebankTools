@@ -9,6 +9,11 @@ rootProject.name = "LVTB2UD"
 
 dependencyResolutionManagement {
     repositories {
+        mavenLocal {
+            content {
+                includeGroup("lv.ailab.morphology")
+            }
+        }
         mavenCentral()
     }
 }
