@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <lvadata xmlns="http://ufal.mff.cuni.cz/pdt/pml/">
   <head>
-    <schema href="lvaschema.xml" />
+    <schema href="lvaschema.xml"/>
     <references>
-      <reffile id="m" name="mdata" href="../c68-zeeni.m" />
-      <reffile id="w" name="wdata" href="../c68-zeeni.w" />
+      <reffile id="m" name="mdata" href="c68-zeeni.m"/>
+      <reffile id="w" name="wdata" href="c68-zeeni.w"/>
     </references>
   </head>
   <meta>
@@ -28,7 +28,7 @@
                 </w.rf>
                 <form>gāja</form>
                 <lemma>iet</lemma>
-                <tag>vmnisii30an</tag>
+                <tag>vmnisi30an</tag>
               </m.rf>
               <role>pred</role>
               <ord>2</ord>
@@ -117,7 +117,7 @@
                 </w.rf>
                 <form>ņēma</form>
                 <lemma>ņemt</lemma>
-                <tag>vmnist130an</tag>
+                <tag>vmnis130an</tag>
               </m.rf>
               <role>pred</role>
               <ord>2</ord>
@@ -183,7 +183,7 @@
                 </w.rf>
                 <form>gāja</form>
                 <lemma>iet</lemma>
-                <tag>vmnisii30an</tag>
+                <tag>vmnisi30an</tag>
               </m.rf>
               <role>pred</role>
               <ord>3</ord>
@@ -248,7 +248,7 @@
                 </w.rf>
                 <form>gāja</form>
                 <lemma>iet</lemma>
-                <tag>vmnisii30an</tag>
+                <tag>vmnisi30an</tag>
               </m.rf>
               <role>pred</role>
               <ord>3</ord>
@@ -274,7 +274,7 @@
                         </w.rf>
                         <form>Skaists</form>
                         <lemma>skaists</lemma>
-                        <tag>afmsnnp</tag>
+                        <tag>amsnnp</tag>
                       </m.rf>
                       <role>attr</role>
                       <ord>1</ord>
@@ -315,7 +315,7 @@
                 </w.rf>
                 <form>gāja</form>
                 <lemma>iet</lemma>
-                <tag>vmnisii30an</tag>
+                <tag>vmnisi30an</tag>
               </m.rf>
               <role>pred</role>
               <ord>3</ord>
@@ -341,7 +341,7 @@
                     </w.rf>
                     <form>ātri</form>
                     <lemma>ātri</lemma>
-                    <tag>rpt</tag>
+                    <tag>rp</tag>
                   </m.rf>
                   <role>adv</role>
                   <ord>2</ord>
@@ -379,7 +379,7 @@
                 </w.rf>
                 <form>gāja</form>
                 <lemma>iet</lemma>
-                <tag>vmnisii30an</tag>
+                <tag>vmnisi30an</tag>
               </m.rf>
               <role>pred</role>
               <ord>5</ord>
@@ -438,7 +438,7 @@
                                 </w.rf>
                                 <form>miegainā</form>
                                 <lemma>miegains</lemma>
-                                <tag>affsnyp</tag>
+                                <tag>afsnyp</tag>
                               </m.rf>
                               <role>attr</role>
                               <ord>3</ord>
@@ -606,7 +606,7 @@
                                 </w.rf>
                                 <form>dzīvoja</form>
                                 <lemma>dzīvot</lemma>
-                                <tag>vmnisi230an</tag>
+                                <tag>vmnis230an</tag>
                               </m.rf>
                               <role>pred</role>
                               <ord>9</ord>
@@ -619,7 +619,7 @@
                                     </w.rf>
                                     <form>kad</form>
                                     <lemma>kad</lemma>
-                                    <tag>r0t</tag>
+                                    <tag>r0</tag>
                                   </m.rf>
                                   <role>adv</role>
                                   <ord>8</ord>
@@ -648,7 +648,7 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0ip003san[actpmn]</tag>
+                  <tag>vm0ip03san[actpmn]</tag>
                   <children>
                     <node id="a-c68-zeeni-p7s1w2">
                       <m.rf id="m-c68-zeeni-p7s1w2">
@@ -658,7 +658,7 @@
                         </w.rf>
                         <form>ir</form>
                         <lemma>būt</lemma>
-                        <tag>vcnipii30an</tag>
+                        <tag>vanipi30an</tag>
                       </m.rf>
                       <role>auxVerb</role>
                       <ord>2</ord>
@@ -712,7 +712,7 @@
                 </w.rf>
                 <form>guļ</form>
                 <lemma>gulēt</lemma>
-                <tag>vmnipt330an</tag>
+                <tag>vmnip330an</tag>
               </m.rf>
               <role>pred</role>
               <ord>5</ord>
@@ -835,7 +835,7 @@
                                 <form_change>spacing</form_change>
                                 <form>skaļi</form>
                                 <lemma>skaļi</lemma>
-                                <tag>rpm</tag>
+                                <tag>rp</tag>
                               </m.rf>
                               <role>adv</role>
                               <ord>7</ord>
@@ -902,7 +902,7 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0ip003san[adjsmn]</tag>
+                  <tag>vm0ip03san[adjsmn]</tag>
                   <children>
                     <node id="a-c68-zeeni-p8s2w3">
                       <m.rf id="m-c68-zeeni-p8s2w3">
@@ -912,7 +912,7 @@
                         </w.rf>
                         <form>ir</form>
                         <lemma>būt</lemma>
-                        <tag>vcnipii30an</tag>
+                        <tag>vcnipi30an</tag>
                       </m.rf>
                       <role>auxVerb</role>
                       <ord>3</ord>
@@ -926,7 +926,7 @@
                         </w.rf>
                         <form>silts</form>
                         <lemma>silts</lemma>
-                        <tag>afmsnnp</tag>
+                        <tag>amsnnp</tag>
                       </m.rf>
                       <role>basElem</role>
                       <ord>4</ord>
@@ -978,7 +978,7 @@
                                 </w.rf>
                                 <form>iet</form>
                                 <lemma>iet</lemma>
-                                <tag>vmnipii30an</tag>
+                                <tag>vmnipi30an</tag>
                               </m.rf>
                               <role>pred</role>
                               <ord>2</ord>
@@ -1054,7 +1054,7 @@
                                 </w.rf>
                                 <form>paliek</form>
                                 <lemma>palikt</lemma>
-                                <tag>vmnipi130an</tag>
+                                <tag>vmnip130an</tag>
                               </m.rf>
                               <role>pred</role>
                               <ord>8</ord>
@@ -1147,7 +1147,7 @@
                                                         </w.rf>
                                                         <form>aiziet</form>
                                                         <lemma>aiziet</lemma>
-                                                        <tag>vmnipii30an</tag>
+                                                        <tag>vmnipi30an</tag>
                                                       </m.rf>
                                                       <role>pred</role>
                                                       <ord>15</ord>
@@ -1156,11 +1156,11 @@
                                                           <m.rf id="m-c68-zeeni-p9s1w13">
                                                             <src.rf>experimental</src.rf>
                                                             <w.rf id="w-c68-zeeni-p9w13">
-                                                              <token>kā</token>
+                                                            <token>kā</token>
                                                             </w.rf>
                                                             <form>kā</form>
                                                             <lemma>kā</lemma>
-                                                            <tag>r0m</tag>
+                                                            <tag>r0</tag>
                                                           </m.rf>
                                                           <role>adv</role>
                                                           <ord>13</ord>
@@ -1169,7 +1169,7 @@
                                                           <m.rf id="m-c68-zeeni-p9s1w14">
                                                             <src.rf>experimental</src.rf>
                                                             <w.rf id="w-c68-zeeni-p9w14">
-                                                              <token>viņš</token>
+                                                            <token>viņš</token>
                                                             </w.rf>
                                                             <form>viņš</form>
                                                             <lemma>viņš</lemma>
@@ -1270,7 +1270,7 @@
                                 </w.rf>
                                 <form>satiekas</form>
                                 <lemma>satikties</lemma>
-                                <tag>vmyipi130an</tag>
+                                <tag>vmyip130an</tag>
                               </m.rf>
                               <role>pred</role>
                               <ord>16</ord>
@@ -1327,7 +1327,7 @@
                                         </w.rf>
                                         <form>iet</form>
                                         <lemma>iet</lemma>
-                                        <tag>vmnipii30an</tag>
+                                        <tag>vmnipi30an</tag>
                                       </m.rf>
                                       <role>pred</role>
                                       <ord>3</ord>
@@ -1403,7 +1403,7 @@
                                         </w.rf>
                                         <form>brauc</form>
                                         <lemma>braukt</lemma>
-                                        <tag>vmnipi130an</tag>
+                                        <tag>vmnip130an</tag>
                                       </m.rf>
                                       <role>pred</role>
                                       <ord>9</ord>
@@ -1582,7 +1582,7 @@
                                 </w.rf>
                                 <form>snieg</form>
                                 <lemma>snigt</lemma>
-                                <tag>vmnipi130an</tag>
+                                <tag>vmnip130an</tag>
                               </m.rf>
                               <role>pred</role>
                               <ord>2</ord>
@@ -1659,7 +1659,7 @@
                                   <children>
                                     <xinfo>
                                       <xtype>xPred</xtype>
-                                      <tag>vm0ip0000an[advs00]</tag>
+                                      <tag>vm0ip000an[advs00]</tag>
                                       <children>
                                         <node id="a-c68-zeeni-p11s1w10">
                                           <m.rf id="m-c68-zeeni-p11s1w10">
@@ -1669,7 +1669,7 @@
                                             </w.rf>
                                             <form>ir</form>
                                             <lemma>būt</lemma>
-                                            <tag>vcnipii30an</tag>
+                                            <tag>vcnipi30an</tag>
                                           </m.rf>
                                           <role>auxVerb</role>
                                           <ord>10</ord>
@@ -1683,7 +1683,7 @@
                                             </w.rf>
                                             <form>silti</form>
                                             <lemma>silti</lemma>
-                                            <tag>rpm</tag>
+                                            <tag>rp</tag>
                                           </m.rf>
                                           <role>basElem</role>
                                           <ord>11</ord>
@@ -1708,7 +1708,7 @@
                                 </w.rf>
                                 <form>līst</form>
                                 <lemma>līt</lemma>
-                                <tag>vmnipi130an</tag>
+                                <tag>vmnip130an</tag>
                               </m.rf>
                               <role>pred</role>
                               <ord>6</ord>
@@ -1867,7 +1867,7 @@
                 </w.rf>
                 <form>paņēma</form>
                 <lemma>paņemt</lemma>
-                <tag>vmnist130an</tag>
+                <tag>vmnis130an</tag>
               </m.rf>
               <role>pred</role>
               <ord>4</ord>
@@ -1999,7 +1999,7 @@
                 </w.rf>
                 <form>teica</form>
                 <lemma>teikt</lemma>
-                <tag>vmnist130an</tag>
+                <tag>vmnis130an</tag>
               </m.rf>
               <role>pred</role>
               <ord>2</ord>
@@ -2051,7 +2051,7 @@
                                     </w.rf>
                                     <form>Iesim</form>
                                     <lemma>iet</lemma>
-                                    <tag>vmnifii1pan</tag>
+                                    <tag>vmnifi1pan</tag>
                                   </m.rf>
                                   <role>pred</role>
                                   <ord>5</ord>
@@ -2125,8 +2125,8 @@
                   <no_space_after>1</no_space_after>
                 </w.rf>
                 <form>nepiekrita</form>
-                <lemma>nepiekrist</lemma>
-                <tag>vmnisi130ay</tag>
+                <lemma>piekrist</lemma>
+                <tag>vmnis130ay</tag>
               </m.rf>
               <role>pred</role>
               <ord>11</ord>
@@ -2188,7 +2188,7 @@
                                     </w.rf>
                                     <form>paliksim</form>
                                     <lemma>palikt</lemma>
-                                    <tag>vmnifi11pan</tag>
+                                    <tag>vmnif11pan</tag>
                                   </m.rf>
                                   <role>pred</role>
                                   <ord>6</ord>
@@ -2201,7 +2201,7 @@
                                         </w.rf>
                                         <form>šonakt</form>
                                         <lemma>šonakt</lemma>
-                                        <tag>r0t</tag>
+                                        <tag>r0</tag>
                                       </m.rf>
                                       <role>adv</role>
                                       <ord>4</ord>
@@ -2214,7 +2214,7 @@
                                         </w.rf>
                                         <form>labāk</form>
                                         <lemma>labi</lemma>
-                                        <tag>rcq</tag>
+                                        <tag>rc</tag>
                                       </m.rf>
                                       <role>adv</role>
                                       <ord>5</ord>
@@ -2228,7 +2228,7 @@
                                         </w.rf>
                                         <form>tepat</form>
                                         <lemma>tepat</lemma>
-                                        <tag>r0p</tag>
+                                        <tag>r0</tag>
                                       </m.rf>
                                       <role>adv</role>
                                       <ord>7</ord>
@@ -2334,7 +2334,7 @@
                     </w.rf>
                     <form>turpināja</form>
                     <lemma>turpināt</lemma>
-                    <tag>vmnist330an</tag>
+                    <tag>vmnis330an</tag>
                   </m.rf>
                   <role>pred</role>
                   <ord>6</ord>
@@ -2415,7 +2415,7 @@
                                         </w.rf>
                                         <form>gan</form>
                                         <lemma>gan</lemma>
-                                        <tag>cs</tag>
+                                        <tag>q</tag>
                                       </m.rf>
                                       <role>basElem</role>
                                       <ord>14</ord>
@@ -2452,7 +2452,7 @@
                                         </w.rf>
                                         <form>iesim</form>
                                         <lemma>iet</lemma>
-                                        <tag>vmnifii1pan</tag>
+                                        <tag>vmnifi1pan</tag>
                                       </m.rf>
                                       <role>pred</role>
                                       <ord>10</ord>
@@ -2479,7 +2479,7 @@
                                             </w.rf>
                                             <form>nu</form>
                                             <lemma>nu</lemma>
-                                            <tag>r0t</tag>
+                                            <tag>r0</tag>
                                           </m.rf>
                                           <role>adv</role>
                                           <ord>9</ord>
@@ -2591,7 +2591,7 @@
                                         </node>
                                         <xinfo>
                                           <xtype>xPred</xtype>
-                                          <tag>vm0ip002san[modals00]</tag>
+                                          <tag>vm0ip02san[modals00]</tag>
                                           <children>
                                             <node id="a-c68-zeeni-p14s1w19">
                                               <m.rf id="m-c68-zeeni-p14s1w19">
@@ -2601,7 +2601,7 @@
                                                 </w.rf>
                                                 <form>vari</form>
                                                 <lemma>varēt</lemma>
-                                                <tag>vonipi32san</tag>
+                                                <tag>vonip32san</tag>
                                               </m.rf>
                                               <role>mod</role>
                                               <ord>19</ord>
@@ -2615,7 +2615,7 @@
                                                 </w.rf>
                                                 <form>palikt</form>
                                                 <lemma>palikt</lemma>
-                                                <tag>vmnn0i1000n</tag>
+                                                <tag>vmnn01000n</tag>
                                               </m.rf>
                                               <role>basElem</role>
                                               <ord>20</ord>
@@ -2723,7 +2723,7 @@
                 </w.rf>
                 <form>nomurmināja</form>
                 <lemma>nomurmināt</lemma>
-                <tag>vmnist330an</tag>
+                <tag>vmnis330an</tag>
               </m.rf>
               <role>pred</role>
               <ord>2</ord>
@@ -2797,7 +2797,7 @@
                                   <children>
                                     <xinfo>
                                       <xtype>xPred</xtype>
-                                      <tag>vm0if0030an[advs00]</tag>
+                                      <tag>vm0if030an[advs00]</tag>
                                       <children>
                                         <node id="a-c68-zeeni-p14s2w7">
                                           <m.rf id="m-c68-zeeni-p14s2w7">
@@ -2807,7 +2807,7 @@
                                             </w.rf>
                                             <form>būs</form>
                                             <lemma>būt</lemma>
-                                            <tag>vcnifii30an</tag>
+                                            <tag>vcnifi30an</tag>
                                           </m.rf>
                                           <role>auxVerb</role>
                                           <ord>7</ord>
@@ -2821,7 +2821,7 @@
                                             </w.rf>
                                             <form>labi</form>
                                             <lemma>labi</lemma>
-                                            <tag>rpm</tag>
+                                            <tag>rp</tag>
                                           </m.rf>
                                           <role>basElem</role>
                                           <ord>8</ord>
@@ -2882,10 +2882,10 @@
               <children>
                 <coordinfo>
                   <coordtype>crdParts</coordtype>
-                  <tag>vmnist030an</tag>
+                  <tag>vmnis030an</tag>
                   <children>
                     <node id="a-c68-zeeni-p14s3x2">
-                      <reduction>vmnist03san</reduction>
+                      <reduction>vmnis03san</reduction>
                       <role>crdPart</role>
                       <children>
                         <node id="a-c68-zeeni-p14s3x4">
@@ -2909,7 +2909,7 @@
                                             </w.rf>
                                             <form>skaidrosies</form>
                                             <lemma>skaidroties</lemma>
-                                            <tag>vmyifi330an</tag>
+                                            <tag>vmyif330an</tag>
                                           </m.rf>
                                           <role>pred</role>
                                           <ord>2</ord>
@@ -2922,7 +2922,7 @@
                                                 </w.rf>
                                                 <form>Rīt</form>
                                                 <lemma>rīt</lemma>
-                                                <tag>r0t</tag>
+                                                <tag>r0</tag>
                                               </m.rf>
                                               <role>adv</role>
                                               <ord>1</ord>
@@ -2971,7 +2971,7 @@
                       <children>
                         <xinfo>
                           <xtype>xPred</xtype>
-                          <tag>vm0is0030an[phases00]</tag>
+                          <tag>vm0is030an[phases00]</tag>
                           <children>
                             <node id="a-c68-zeeni-p14s3w6">
                               <m.rf id="m-c68-zeeni-p14s3w6">
@@ -2981,7 +2981,7 @@
                                 </w.rf>
                                 <form>turpināja</form>
                                 <lemma>turpināt</lemma>
-                                <tag>vpnisi330an</tag>
+                                <tag>vpnis330an</tag>
                               </m.rf>
                               <role>mod</role>
                               <ord>6</ord>
@@ -2995,7 +2995,7 @@
                                 </w.rf>
                                 <form>adīt</form>
                                 <lemma>adīt</lemma>
-                                <tag>vmnn0t3000n</tag>
+                                <tag>vmnn03000n</tag>
                               </m.rf>
                               <role>basElem</role>
                               <ord>7</ord>
@@ -3049,7 +3049,7 @@
               <children>
                 <coordinfo>
                   <coordtype>crdParts</coordtype>
-                  <tag>vm0is0030a0</tag>
+                  <tag>vm0is030a0</tag>
                   <children>
                     <node id="a-c68-zeeni-p15s1w6">
                       <m.rf id="m-c68-zeeni-p15s1w6">
@@ -3059,7 +3059,7 @@
                         </w.rf>
                         <form>paņēma</form>
                         <lemma>paņemt</lemma>
-                        <tag>vmnist130an</tag>
+                        <tag>vmnis130an</tag>
                       </m.rf>
                       <role>crdPart</role>
                       <ord>6</ord>
@@ -3123,7 +3123,7 @@
                         </w.rf>
                         <form>izņēma</form>
                         <lemma>izņemt</lemma>
-                        <tag>vmnist130an</tag>
+                        <tag>vmnis130an</tag>
                       </m.rf>
                       <role>crdPart</role>
                       <ord>10</ord>
@@ -3357,7 +3357,7 @@
                 </w.rf>
                 <form>tiek</form>
                 <lemma>tikt</lemma>
-                <tag>vmnipi130an</tag>
+                <tag>vmnip130an</tag>
               </m.rf>
               <role>pred</role>
               <ord>12</ord>
@@ -3390,7 +3390,7 @@
                             </w.rf>
                             <form>līdzi</form>
                             <lemma>līdzi</lemma>
-                            <tag>rrp</tag>
+                            <tag>r0</tag>
                           </m.rf>
                           <role>prep</role>
                           <ord>14</ord>
@@ -3414,7 +3414,7 @@
                   <ord>1</ord>
                   <children>
                     <node id="a-c68-zeeni-p16s1x2">
-                      <role>appCl</role>
+                      <role>attrCl</role>
                       <children>
                         <pmcinfo>
                           <pmctype>subrCl</pmctype>
@@ -3440,7 +3440,7 @@
                                 </w.rf>
                                 <form>noslimoja</form>
                                 <lemma>noslimot</lemma>
-                                <tag>vmnisi230an</tag>
+                                <tag>vmnis230an</tag>
                               </m.rf>
                               <role>pred</role>
                               <ord>5</ord>
@@ -3531,7 +3531,7 @@
                                     </w.rf>
                                     <form>pērn</form>
                                     <lemma>pērn</lemma>
-                                    <tag>r0t</tag>
+                                    <tag>r0</tag>
                                   </m.rf>
                                   <role>adv</role>
                                   <ord>4</ord>
@@ -3565,7 +3565,7 @@
                     </w.rf>
                     <form>labi</form>
                     <lemma>labi</lemma>
-                    <tag>rpm</tag>
+                    <tag>rp</tag>
                   </m.rf>
                   <role>adv</role>
                   <ord>11</ord>
@@ -3579,7 +3579,7 @@
                     </w.rf>
                     <form>mācībās</form>
                     <lemma>mācība</lemma>
-                    <tag>ncfdl4</tag>
+                    <tag>ncfpl4</tag>
                   </m.rf>
                   <role>adv</role>
                   <ord>15</ord>
@@ -3638,8 +3638,8 @@
                               <token>nelīs</token>
                             </w.rf>
                             <form>nelīs</form>
-                            <lemma>nelīt</lemma>
-                            <tag>vmnifi130ay</tag>
+                            <lemma>līt</lemma>
+                            <tag>vmnif130ay</tag>
                           </m.rf>
                           <role>pred</role>
                           <ord>3</ord>
@@ -3672,7 +3672,7 @@
                             </node>
                             <xinfo>
                               <xtype>xPred</xtype>
-                              <tag>vm0if003san[actpmn]</tag>
+                              <tag>vm0if03san[actpmn]</tag>
                               <children>
                                 <node id="a-c68-zeeni-p17s1w7">
                                   <m.rf id="m-c68-zeeni-p17s1w7">
@@ -3682,7 +3682,7 @@
                                     </w.rf>
                                     <form>būs</form>
                                     <lemma>būt</lemma>
-                                    <tag>vcnifii30an</tag>
+                                    <tag>vanifi30an</tag>
                                   </m.rf>
                                   <role>auxVerb</role>
                                   <ord>7</ord>
@@ -3758,7 +3758,7 @@
                 </w.rf>
                 <form>rīt</form>
                 <lemma>rīt</lemma>
-                <tag>r0t</tag>
+                <tag>r0</tag>
               </m.rf>
               <role>sit</role>
               <ord>2</ord>
@@ -3776,7 +3776,7 @@
                 </w.rf>
                 <form>rīkosim</form>
                 <lemma>rīkot</lemma>
-                <tag>vmnift21pan</tag>
+                <tag>vmnif21pan</tag>
               </m.rf>
               <role>pred</role>
               <ord>11</ord>
@@ -3866,7 +3866,7 @@
                                 </w.rf>
                                 <form>pārtrauc</form>
                                 <lemma>pārtraukt</lemma>
-                                <tag>vmnipt130an</tag>
+                                <tag>vmnip130an</tag>
                               </m.rf>
                               <role>pred</role>
                               <ord>13</ord>
@@ -3904,7 +3904,7 @@
                                                 <lemma>-</lemma>
                                                 <tag>zd</tag>
                                               </m.rf>
-                                              <reduction>vm0if0030p0</reduction>
+                                              <reduction>vm0if030p0</reduction>
                                               <role>pred</role>
                                               <ord>10</ord>
                                               <children>
@@ -3916,7 +3916,7 @@
                                                     </w.rf>
                                                     <form>turpmāk</form>
                                                     <lemma>turpmāk</lemma>
-                                                    <tag>r0t</tag>
+                                                    <tag>r0</tag>
                                                   </m.rf>
                                                   <role>adv</role>
                                                   <ord>8</ord>
@@ -4113,7 +4113,7 @@
                             </w.rf>
                             <form>savukārt</form>
                             <lemma>savukārt</lemma>
-                            <tag>r0m</tag>
+                            <tag>r0</tag>
                           </m.rf>
                           <role>sit</role>
                           <ord>17</ord>
@@ -4131,7 +4131,7 @@
                                 <lemma>-</lemma>
                                 <tag>zd</tag>
                               </m.rf>
-                              <reduction>vmnipt130an(pārtrauc)</reduction>
+                              <reduction>vmnip130an(pārtrauc)</reduction>
                               <role>pred</role>
                               <ord>20</ord>
                               <children>
@@ -4247,7 +4247,7 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0ip0030an[substsmn]</tag>
+                  <tag>vm0ip030an[substsmn]</tag>
                   <children>
                     <node id="a-c68-zeeni-p18s2w2">
                       <m.rf id="m-c68-zeeni-p18s2w2">
@@ -4259,7 +4259,7 @@
                         <lemma>-</lemma>
                         <tag>zd</tag>
                       </m.rf>
-                      <reduction>vcnipii30an(ir)</reduction>
+                      <reduction>vcnipi30an(ir)</reduction>
                       <role>auxVerb</role>
                       <ord>2</ord>
                     </node>
@@ -4298,7 +4298,7 @@
                             </w.rf>
                             <form>labākais</form>
                             <lemma>labs</lemma>
-                            <tag>afmsnyc</tag>
+                            <tag>amsnyc</tag>
                           </m.rf>
                           <role>attr</role>
                           <ord>4</ord>
@@ -4363,7 +4363,7 @@
                             </w.rf>
                             <form>interesē</form>
                             <lemma>interesēt</lemma>
-                            <tag>vmnipt230an</tag>
+                            <tag>vmnip230an</tag>
                           </m.rf>
                           <role>pred</role>
                           <ord>9</ord>
@@ -4467,7 +4467,7 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0ip003pan[adjsfn]</tag>
+                  <tag>vm0ip03pan[adjsfn]</tag>
                   <children>
                     <node id="a-c68-zeeni-p19s1w2">
                       <m.rf id="m-c68-zeeni-p19s1w2">
@@ -4477,7 +4477,7 @@
                         </w.rf>
                         <form>ir</form>
                         <lemma>būt</lemma>
-                        <tag>vcnipii30an</tag>
+                        <tag>vcnipi30an</tag>
                       </m.rf>
                       <role>auxVerb</role>
                       <ord>2</ord>
@@ -4490,7 +4490,7 @@
                         </w.rf>
                         <form>zilas</form>
                         <lemma>zils</lemma>
-                        <tag>affpnnp</tag>
+                        <tag>afpnnp</tag>
                       </m.rf>
                       <role>basElem</role>
                       <ord>4</ord>
@@ -4503,7 +4503,7 @@
                             </w.rf>
                             <form>tik</form>
                             <lemma>tik</lemma>
-                            <tag>r0q</tag>
+                            <tag>r0</tag>
                           </m.rf>
                           <role>adv</role>
                           <ord>3</ord>
@@ -4546,7 +4546,7 @@
                 </w.rf>
                 <form>zinām</form>
                 <lemma>zināt</lemma>
-                <tag>vmnipt31pan</tag>
+                <tag>vmnip31pan</tag>
               </m.rf>
               <role>pred</role>
               <ord>2</ord>
@@ -4558,7 +4558,7 @@
                       <pmctype>subrCl</pmctype>
                       <children>
                         <node id="a-c68-zeeni-p20s1x2">
-                          <reduction>vm000000000</reduction>
+                          <reduction>vm00000000</reduction>
                           <role>pred</role>
                           <children>
                             <node id="a-c68-zeeni-p20s1w4">
@@ -4570,7 +4570,7 @@
                                 </w.rf>
                                 <form>kā</form>
                                 <lemma>kā</lemma>
-                                <tag>r0m</tag>
+                                <tag>r0</tag>
                               </m.rf>
                               <role>adv</role>
                               <ord>4</ord>
@@ -4641,7 +4641,7 @@
                 </w.rf>
                 <form>Līst</form>
                 <lemma>līt</lemma>
-                <tag>vmnn0i1000n</tag>
+                <tag>vmnn01000n</tag>
               </m.rf>
               <role>pred</role>
               <ord>1</ord>
@@ -4879,7 +4879,7 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0ip003pan[adjsfn]</tag>
+                  <tag>vm0ip03pan[adjsfn]</tag>
                   <children>
                     <node id="a-c68-zeeni-p23s1w9">
                       <m.rf id="m-c68-zeeni-p23s1w9">
@@ -4889,7 +4889,7 @@
                         </w.rf>
                         <form>ir</form>
                         <lemma>būt</lemma>
-                        <tag>vcnipii30an</tag>
+                        <tag>vcnipi30an</tag>
                       </m.rf>
                       <role>auxVerb</role>
                       <ord>9</ord>
@@ -4940,7 +4940,7 @@
               <children>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0ip0030an[modals00]</tag>
+                  <tag>vm0ip030an[modals00]</tag>
                   <children>
                     <node id="a-c68-zeeni-p24s1w2">
                       <m.rf id="m-c68-zeeni-p24s1w2">
@@ -4950,7 +4950,7 @@
                         </w.rf>
                         <form>var</form>
                         <lemma>varēt</lemma>
-                        <tag>vonipi330an</tag>
+                        <tag>vonip330an</tag>
                       </m.rf>
                       <role>mod</role>
                       <ord>2</ord>
@@ -4963,7 +4963,7 @@
                         </w.rf>
                         <form>dot</form>
                         <lemma>dot</lemma>
-                        <tag>vmnn0ti000n</tag>
+                        <tag>vmnn0i000n</tag>
                       </m.rf>
                       <role>basElem</role>
                       <ord>3</ord>
@@ -5003,24 +5003,24 @@
                                 </w.rf>
                                 <form>divus</form>
                                 <lemma>divi</lemma>
-                                <tag>mcsmpa</tag>
+                                <tag>mcmpa</tag>
                               </m.rf>
                               <role>attr</role>
                               <ord>7</ord>
                               <children>
                                 <node id="a-c68-zeeni-p24s1x2">
-                                  <role>adv</role>
+                                  <role>spc</role>
                                   <children>
                                     <xinfo>
                                       <xtype>xSimile</xtype>
-                                      <tag>rcq[compy]</tag>
+                                      <tag>rc[compy]</tag>
                                       <children>
                                         <node id="a-c68-zeeni-p24s1x3">
                                           <role>basElem</role>
                                           <children>
                                             <xinfo>
                                               <xtype>xParticle</xtype>
-                                              <tag>rcq[neg]</tag>
+                                              <tag>rc[neg]</tag>
                                               <children>
                                                 <node id="a-c68-zeeni-p24s1w4">
                                                   <m.rf id="m-c68-zeeni-p24s1w4">
@@ -5043,7 +5043,7 @@
                                                     </w.rf>
                                                     <form>vairāk</form>
                                                     <lemma>daudz</lemma>
-                                                    <tag>rcq</tag>
+                                                    <tag>rc</tag>
                                                   </m.rf>
                                                   <role>basElem</role>
                                                   <ord>5</ord>
@@ -5110,7 +5110,7 @@
                 </w.rf>
                 <form>noslēdzās</form>
                 <lemma>noslēgties</lemma>
-                <tag>vmyisi230an</tag>
+                <tag>vmyis230an</tag>
               </m.rf>
               <role>pred</role>
               <ord>2</ord>
@@ -5157,17 +5157,17 @@
                                 </w.rf>
                                 <form>pārliecinošu</form>
                                 <lemma>pārliecinošs</lemma>
-                                <tag>affsanp</tag>
+                                <tag>afsanp</tag>
                               </m.rf>
                               <role>attr</role>
                               <ord>6</ord>
                               <children>
                                 <node id="a-c68-zeeni-p25s1x2">
-                                  <role>adv</role>
+                                  <role>spc</role>
                                   <children>
                                     <xinfo>
                                       <xtype>xSimile</xtype>
-                                      <tag>rcq[compy]</tag>
+                                      <tag>rc[compy]</tag>
                                       <children>
                                         <node id="a-c68-zeeni-p25s1w4">
                                           <m.rf id="m-c68-zeeni-p25s1w4">
@@ -5177,7 +5177,7 @@
                                             </w.rf>
                                             <form>vairāk</form>
                                             <lemma>daudz</lemma>
-                                            <tag>rcq</tag>
+                                            <tag>rc</tag>
                                           </m.rf>
                                           <role>basElem</role>
                                           <ord>4</ord>
@@ -5253,7 +5253,7 @@
                 </w.rf>
                 <form>mīl</form>
                 <lemma>mīlēt</lemma>
-                <tag>vmnipt330an</tag>
+                <tag>vmnip330an</tag>
               </m.rf>
               <role>pred</role>
               <ord>7</ord>
@@ -5279,7 +5279,7 @@
                     </w.rf>
                     <form>vairāk</form>
                     <lemma>daudz</lemma>
-                    <tag>rcq</tag>
+                    <tag>rc</tag>
                   </m.rf>
                   <role>adv</role>
                   <ord>2</ord>
@@ -5289,7 +5289,7 @@
                       <children>
                         <xinfo>
                           <xtype>xSimile</xtype>
-                          <tag>r0p[compn]</tag>
+                          <tag>r0[compn]</tag>
                           <children>
                             <node id="a-c68-zeeni-p26s1w3">
                               <m.rf id="m-c68-zeeni-p26s1w3">
@@ -5309,7 +5309,7 @@
                               <children>
                                 <xinfo>
                                   <xtype>coordAnal</xtype>
-                                  <tag>r0p</tag>
+                                  <tag>r0</tag>
                                   <children>
                                     <node id="a-c68-zeeni-p26s1w4">
                                       <m.rf id="m-c68-zeeni-p26s1w4">
@@ -5319,7 +5319,7 @@
                                         </w.rf>
                                         <form>jebkur</form>
                                         <lemma>jebkur</lemma>
-                                        <tag>r0p</tag>
+                                        <tag>r0</tag>
                                       </m.rf>
                                       <role>basElem</role>
                                       <ord>4</ord>
@@ -5332,7 +5332,7 @@
                                         </w.rf>
                                         <form>citur</form>
                                         <lemma>citur</lemma>
-                                        <tag>r0p</tag>
+                                        <tag>r0</tag>
                                       </m.rf>
                                       <role>basElem</role>
                                       <ord>5</ord>
@@ -5369,7 +5369,7 @@
                     </w.rf>
                     <form>paēst</form>
                     <lemma>paēst</lemma>
-                    <tag>vmnn0t1000n</tag>
+                    <tag>vmnn01000n</tag>
                   </m.rf>
                   <role>spc</role>
                   <ord>9</ord>
@@ -5382,7 +5382,7 @@
                         </w.rf>
                         <form>labi</form>
                         <lemma>labi</lemma>
-                        <tag>rpm</tag>
+                        <tag>rp</tag>
                       </m.rf>
                       <role>adv</role>
                       <ord>8</ord>
@@ -5432,14 +5432,14 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0ip001san[adjpfn]</tag>
+                  <tag>vm0ip01san[adjpfn]</tag>
                   <children>
                     <node id="a-c68-zeeni-p27s1x2">
                       <role>auxVerb</role>
                       <children>
                         <xinfo>
                           <xtype>xPred</xtype>
-                          <tag>vt0ip001san[actpfn]</tag>
+                          <tag>vc0ip01san[actpfn]</tag>
                           <children>
                             <node id="a-c68-zeeni-p27s1w2">
                               <m.rf id="m-c68-zeeni-p27s1w2">
@@ -5449,7 +5449,7 @@
                                 </w.rf>
                                 <form>esmu</form>
                                 <lemma>būt</lemma>
-                                <tag>vcnipii1san</tag>
+                                <tag>vanipi1san</tag>
                               </m.rf>
                               <role>auxVerb</role>
                               <ord>2</ord>
@@ -5462,7 +5462,7 @@
                                 </w.rf>
                                 <form>kļuvusi</form>
                                 <lemma>kļūt</lemma>
-                                <tag>vtnpdfsnasnpn</tag>
+                                <tag>vcnpdfsnasnpn</tag>
                               </m.rf>
                               <role>basElem</role>
                               <ord>3</ord>
@@ -5480,7 +5480,7 @@
                         </w.rf>
                         <form>veca</form>
                         <lemma>vecs</lemma>
-                        <tag>affsnnp</tag>
+                        <tag>afsnnp</tag>
                       </m.rf>
                       <role>basElem</role>
                       <ord>4</ord>
@@ -5530,14 +5530,14 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0ip003say[modalsmn]</tag>
+                  <tag>vm0ip03say[modalsmn]</tag>
                   <children>
                     <node id="a-c68-zeeni-p27s2x2">
                       <role>basElem</role>
                       <children>
                         <xinfo>
                           <xtype>xPred</xtype>
-                          <tag>vm0n0000s0n[adjsmn]</tag>
+                          <tag>vm0n000s0n[adjsmn]</tag>
                           <children>
                             <node id="a-c68-zeeni-p27s2w3">
                               <m.rf id="m-c68-zeeni-p27s2w3">
@@ -5547,7 +5547,7 @@
                                 </w.rf>
                                 <form>kļūt</form>
                                 <lemma>kļūt</lemma>
-                                <tag>vtnn0i1000n</tag>
+                                <tag>vcnn01000n</tag>
                               </m.rf>
                               <role>auxVerb</role>
                               <ord>3</ord>
@@ -5561,7 +5561,7 @@
                                 </w.rf>
                                 <form>vecs</form>
                                 <lemma>vecs</lemma>
-                                <tag>afmsnnp</tag>
+                                <tag>amsnnp</tag>
                               </m.rf>
                               <role>basElem</role>
                               <ord>4</ord>
@@ -5577,8 +5577,8 @@
                           <token>negrib</token>
                         </w.rf>
                         <form>negrib</form>
-                        <lemma>negribēt</lemma>
-                        <tag>vonipi330ay</tag>
+                        <lemma>gribēt</lemma>
+                        <tag>vonip330ay</tag>
                       </m.rf>
                       <role>mod</role>
                       <ord>2</ord>
@@ -5678,14 +5678,14 @@
               <children>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0ip001san[adjpfn]</tag>
+                  <tag>vm0ip01san[adjpfn]</tag>
                   <children>
                     <node id="a-c68-zeeni-p27s3x3">
                       <role>auxVerb</role>
                       <children>
                         <xinfo>
                           <xtype>xPred</xtype>
-                          <tag>vt0ip001san[actpfn]</tag>
+                          <tag>vc0ip01san[actpfn]</tag>
                           <children>
                             <node id="a-c68-zeeni-p27s3w5">
                               <m.rf id="m-c68-zeeni-p27s3w5">
@@ -5695,7 +5695,7 @@
                                 </w.rf>
                                 <form>esmu</form>
                                 <lemma>būt</lemma>
-                                <tag>vcnipii1san</tag>
+                                <tag>vanipi1san</tag>
                               </m.rf>
                               <role>auxVerb</role>
                               <ord>5</ord>
@@ -5709,7 +5709,7 @@
                                 </w.rf>
                                 <form>palikusi</form>
                                 <lemma>palikt</lemma>
-                                <tag>vtnpdfsnasnpn</tag>
+                                <tag>vcnpdfsnasnpn</tag>
                               </m.rf>
                               <role>basElem</role>
                               <ord>6</ord>
@@ -5727,7 +5727,7 @@
                         </w.rf>
                         <form>Veca</form>
                         <lemma>vecs</lemma>
-                        <tag>affsnnp</tag>
+                        <tag>afsnnp</tag>
                       </m.rf>
                       <role>basElem</role>
                       <ord>1</ord>
@@ -5764,14 +5764,14 @@
               <children>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0ip001san[adjpfn]</tag>
+                  <tag>vm0ip01san[adjpfn]</tag>
                   <children>
                     <node id="a-c68-zeeni-p27s4x2">
                       <role>auxVerb</role>
                       <children>
                         <xinfo>
                           <xtype>xPred</xtype>
-                          <tag>vt0ip001san[actpfn]</tag>
+                          <tag>vc0ip01san[actpfn]</tag>
                           <children>
                             <node id="a-c68-zeeni-p27s4w2">
                               <m.rf id="m-c68-zeeni-p27s4w2">
@@ -5781,7 +5781,7 @@
                                 </w.rf>
                                 <form>šķietu</form>
                                 <lemma>šķist</lemma>
-                                <tag>vtnipi11san</tag>
+                                <tag>vcnip11san</tag>
                               </m.rf>
                               <role>auxVerb</role>
                               <ord>2</ord>
@@ -5795,7 +5795,7 @@
                                 </w.rf>
                                 <form>palikusi</form>
                                 <lemma>palikt</lemma>
-                                <tag>vtnpdfsnasnpn</tag>
+                                <tag>vcnpdfsnasnpn</tag>
                               </m.rf>
                               <role>basElem</role>
                               <ord>3</ord>
@@ -5812,7 +5812,7 @@
                         </w.rf>
                         <form>Veca</form>
                         <lemma>vecs</lemma>
-                        <tag>affsnnp</tag>
+                        <tag>afsnnp</tag>
                       </m.rf>
                       <role>basElem</role>
                       <ord>1</ord>
@@ -5849,14 +5849,14 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0is003san[adjsmn]</tag>
+                  <tag>vm0is03san[adjsmn]</tag>
                   <children>
                     <node id="a-c68-zeeni-p28s1x2">
                       <role>basElem</role>
                       <children>
                         <coordinfo>
                           <coordtype>crdParts</coordtype>
-                          <tag>afmsnnp</tag>
+                          <tag>amsnnp</tag>
                           <children>
                             <node id="a-c68-zeeni-p28s1w3">
                               <m.rf id="m-c68-zeeni-p28s1w3">
@@ -5866,7 +5866,7 @@
                                 </w.rf>
                                 <form>mazs</form>
                                 <lemma>mazs</lemma>
-                                <tag>afmsnnp</tag>
+                                <tag>amsnnp</tag>
                               </m.rf>
                               <role>crdPart</role>
                               <ord>3</ord>
@@ -5893,7 +5893,7 @@
                                 </w.rf>
                                 <form>slimīgs</form>
                                 <lemma>slimīgs</lemma>
-                                <tag>afmsnnp</tag>
+                                <tag>amsnnp</tag>
                               </m.rf>
                               <role>crdPart</role>
                               <ord>5</ord>
@@ -5910,7 +5910,7 @@
                         </w.rf>
                         <form>bija</form>
                         <lemma>būt</lemma>
-                        <tag>vcnisii30an</tag>
+                        <tag>vcnisi30an</tag>
                       </m.rf>
                       <role>auxVerb</role>
                       <ord>2</ord>
@@ -5962,7 +5962,7 @@
                                 </w.rf>
                                 <form>piederēs</form>
                                 <lemma>piederēt</lemma>
-                                <tag>vmnifi330an</tag>
+                                <tag>vmnif330an</tag>
                               </m.rf>
                               <role>pred</role>
                               <ord>7</ord>
@@ -5975,7 +5975,7 @@
                                     </w.rf>
                                     <form>kādreiz</form>
                                     <lemma>kādreiz</lemma>
-                                    <tag>r0t</tag>
+                                    <tag>r0</tag>
                                   </m.rf>
                                   <role>adv</role>
                                   <ord>6</ord>
@@ -6029,7 +6029,7 @@
                                 </w.rf>
                                 <form>ir</form>
                                 <lemma>būt</lemma>
-                                <tag>vmnipii30an</tag>
+                                <tag>vmnipi30an</tag>
                               </m.rf>
                               <role>pred</role>
                               <ord>2</ord>
@@ -6055,7 +6055,7 @@
                                         </w.rf>
                                         <form>skaista</form>
                                         <lemma>skaists</lemma>
-                                        <tag>affsnnp</tag>
+                                        <tag>afsnnp</tag>
                                       </m.rf>
                                       <role>attr</role>
                                       <ord>3</ord>
@@ -6143,7 +6143,7 @@
                 </w.rf>
                 <form>salst</form>
                 <lemma>salt</lemma>
-                <tag>vmnipi130an</tag>
+                <tag>vmnip130an</tag>
               </m.rf>
               <role>pred</role>
               <ord>2</ord>
@@ -6201,7 +6201,7 @@
                                 </node>
                                 <xinfo>
                                   <xtype>xPred</xtype>
-                                  <tag>vm0is0030an[phases00]</tag>
+                                  <tag>vm0is030an[phases00]</tag>
                                   <children>
                                     <node id="a-c68-zeeni-p30s1w5">
                                       <m.rf id="m-c68-zeeni-p30s1w5">
@@ -6211,7 +6211,7 @@
                                         </w.rf>
                                         <form>sāka</form>
                                         <lemma>sākt</lemma>
-                                        <tag>vpnisi130an</tag>
+                                        <tag>vpnis130an</tag>
                                       </m.rf>
                                       <role>mod</role>
                                       <ord>5</ord>
@@ -6224,7 +6224,7 @@
                                         </w.rf>
                                         <form>čivināt</form>
                                         <lemma>čivināt</lemma>
-                                        <tag>vmnn0t3000n</tag>
+                                        <tag>vmnn03000n</tag>
                                       </m.rf>
                                       <role>basElem</role>
                                       <ord>6</ord>
@@ -6248,7 +6248,7 @@
                               <children>
                                 <xinfo>
                                   <xtype>xPred</xtype>
-                                  <tag>vm0is003san[adjsmn]</tag>
+                                  <tag>vm0is03san[adjsmn]</tag>
                                   <children>
                                     <node id="a-c68-zeeni-p30s1w8">
                                       <m.rf id="m-c68-zeeni-p30s1w8">
@@ -6258,7 +6258,7 @@
                                         </w.rf>
                                         <form>kļuva</form>
                                         <lemma>kļūt</lemma>
-                                        <tag>vtnisi130an</tag>
+                                        <tag>vcnis130an</tag>
                                       </m.rf>
                                       <role>auxVerb</role>
                                       <ord>8</ord>
@@ -6272,7 +6272,7 @@
                                         </w.rf>
                                         <form>siltāks</form>
                                         <lemma>silts</lemma>
-                                        <tag>afmsnnc</tag>
+                                        <tag>amsnnc</tag>
                                       </m.rf>
                                       <role>basElem</role>
                                       <ord>9</ord>
@@ -6385,7 +6385,7 @@
                 </w.rf>
                 <form>traucas</form>
                 <lemma>traukties</lemma>
-                <tag>vmyipi130an</tag>
+                <tag>vmyip130an</tag>
               </m.rf>
               <role>pred</role>
               <ord>13</ord>
@@ -6476,7 +6476,7 @@
                                             </w.rf>
                                             <form>oranžas</form>
                                             <lemma>oranžs</lemma>
-                                            <tag>arfpanp</tag>
+                                            <tag>afpanp</tag>
                                           </m.rf>
                                           <role>attr</role>
                                           <ord>10</ord>
@@ -6570,7 +6570,7 @@
                                         </w.rf>
                                         <form>griezīgi</form>
                                         <lemma>griezīgi</lemma>
-                                        <tag>rpm</tag>
+                                        <tag>rp</tag>
                                       </m.rf>
                                       <role>adv</role>
                                       <ord>6</ord>
@@ -6633,7 +6633,7 @@
                             </w.rf>
                             <form>ātrās</form>
                             <lemma>ātrs</lemma>
-                            <tag>affsgyp</tag>
+                            <tag>afsgyp</tag>
                           </m.rf>
                           <role>attr</role>
                           <ord>14</ord>
@@ -6676,7 +6676,7 @@
                 </w.rf>
                 <form>atvēra</form>
                 <lemma>atvērt</lemma>
-                <tag>vmnist130an</tag>
+                <tag>vmnis130an</tag>
               </m.rf>
               <role>pred</role>
               <ord>8</ord>
@@ -6844,17 +6844,17 @@
                     </w.rf>
                     <form>prom</form>
                     <lemma>prom</lemma>
-                    <tag>r0p</tag>
+                    <tag>r0</tag>
                   </m.rf>
                   <role>adv</role>
                   <ord>3</ord>
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0dp0000an[acts00]</tag>
+                  <tag>vm0dp000an[acts00]</tag>
                   <children>
                     <node id="a-c68-zeeni-p32s1x2">
-                      <reduction>vcnipii30an(ir)</reduction>
+                      <reduction>vanipi30an(ir)</reduction>
                       <role>auxVerb</role>
                     </node>
                     <node id="a-c68-zeeni-p32s1w2">
@@ -6865,7 +6865,7 @@
                         </w.rf>
                         <form>jāiet</form>
                         <lemma>iet</lemma>
-                        <tag>vmnd0ii00an</tag>
+                        <tag>vmnd0i00an</tag>
                       </m.rf>
                       <role>basElem</role>
                       <ord>2</ord>
@@ -6908,7 +6908,7 @@
                     </w.rf>
                     <form>Laukā</form>
                     <lemma>laukā</lemma>
-                    <tag>r0p</tag>
+                    <tag>r0</tag>
                   </m.rf>
                   <role>adv</role>
                   <ord>1</ord>
@@ -6928,7 +6928,7 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0ip0030an[substsfa]</tag>
+                  <tag>vm0ip030an[substsfa]</tag>
                   <children>
                     <node id="a-c68-zeeni-p33s1w3">
                       <m.rf id="m-c68-zeeni-p33s1w3">
@@ -6938,7 +6938,7 @@
                         </w.rf>
                         <form>ir</form>
                         <lemma>būt</lemma>
-                        <tag>vcnipii30an</tag>
+                        <tag>vcnipi30an</tag>
                       </m.rf>
                       <role>auxVerb</role>
                       <ord>3</ord>
@@ -7017,7 +7017,7 @@
                 </w.rf>
                 <form>domāju</form>
                 <lemma>domāt</lemma>
-                <tag>vmnipt21san</tag>
+                <tag>vmnip21san</tag>
               </m.rf>
               <role>pred</role>
               <ord>8</ord>
@@ -7029,7 +7029,7 @@
                       <pmctype>subrCl</pmctype>
                       <children>
                         <node id="a-c68-zeeni-p34s1x3">
-                          <reduction>vmnipii30an(ir)</reduction>
+                          <reduction>vmnipi30an(ir)</reduction>
                           <role>pred</role>
                           <children>
                             <node id="a-c68-zeeni-p34s1x4">
@@ -7117,7 +7117,7 @@
                             </w.rf>
                             <form>ir</form>
                             <lemma>būt</lemma>
-                            <tag>vmnipii30an</tag>
+                            <tag>vmnipi30an</tag>
                           </m.rf>
                           <role>pred</role>
                           <ord>5</ord>
@@ -7250,7 +7250,7 @@
                 </w.rf>
                 <form>ienāca</form>
                 <lemma>ienākt</lemma>
-                <tag>vmnisi130an</tag>
+                <tag>vmnis130an</tag>
               </m.rf>
               <role>pred</role>
               <ord>2</ord>
@@ -7266,7 +7266,7 @@
                           <children>
                             <xinfo>
                               <xtype>xPred</xtype>
-                              <tag>vm0ip0030an[modals00]</tag>
+                              <tag>vm0ip030an[modals00]</tag>
                               <children>
                                 <node id="a-c68-zeeni-p35s1w6">
                                   <m.rf id="m-c68-zeeni-p35s1w6">
@@ -7276,7 +7276,7 @@
                                     </w.rf>
                                     <form>vajag</form>
                                     <lemma>vajadzēt</lemma>
-                                    <tag>vonipi330an</tag>
+                                    <tag>vonip330an</tag>
                                   </m.rf>
                                   <role>mod</role>
                                   <ord>6</ord>
@@ -7289,7 +7289,7 @@
                                     </w.rf>
                                     <form>nopirkt</form>
                                     <lemma>nopirkt</lemma>
-                                    <tag>vmnn0t1000n</tag>
+                                    <tag>vmnn01000n</tag>
                                   </m.rf>
                                   <role>basElem</role>
                                   <ord>7</ord>
@@ -7404,7 +7404,7 @@
                 </w.rf>
                 <form>likās</form>
                 <lemma>likties</lemma>
-                <tag>vmyisi130an</tag>
+                <tag>vmyis130an</tag>
               </m.rf>
               <role>pred</role>
               <ord>2</ord>
@@ -7424,7 +7424,7 @@
                             </w.rf>
                             <form>gudrs</form>
                             <lemma>gudrs</lemma>
-                            <tag>afmsnnp</tag>
+                            <tag>amsnnp</tag>
                           </m.rf>
                           <role>basElem</role>
                           <ord>3</ord>
@@ -7493,7 +7493,7 @@
                 </w.rf>
                 <form>nav</form>
                 <lemma>būt</lemma>
-                <tag>vmnipii30ay</tag>
+                <tag>vmnipi30ay</tag>
               </m.rf>
               <role>pred</role>
               <ord>4</ord>
@@ -7559,7 +7559,7 @@
                     </w.rf>
                     <form>gaidīt</form>
                     <lemma>gaidīt</lemma>
-                    <tag>vmnn0t3000n</tag>
+                    <tag>vmnn03000n</tag>
                   </m.rf>
                   <role>subj</role>
                   <ord>6</ord>
@@ -7652,14 +7652,14 @@
                     </w.rf>
                     <form>vismaz</form>
                     <lemma>vismaz</lemma>
-                    <tag>r0q</tag>
+                    <tag>r0</tag>
                   </m.rf>
                   <role>adv</role>
                   <ord>3</ord>
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0is0030ay[advs00]</tag>
+                  <tag>vm0is030ay[advs00]</tag>
                   <children>
                     <node id="a-c68-zeeni-p38s1w4">
                       <m.rf id="m-c68-zeeni-p38s1w4">
@@ -7669,7 +7669,7 @@
                         </w.rf>
                         <form>nebija</form>
                         <lemma>būt</lemma>
-                        <tag>vcnisii30ay</tag>
+                        <tag>vcnisi30ay</tag>
                       </m.rf>
                       <role>auxVerb</role>
                       <ord>4</ord>
@@ -7683,7 +7683,7 @@
                         </w.rf>
                         <form>garlaicīgi</form>
                         <lemma>garlaicīgi</lemma>
-                        <tag>r0m</tag>
+                        <tag>rp</tag>
                       </m.rf>
                       <role>basElem</role>
                       <ord>5</ord>
@@ -7723,7 +7723,7 @@
                 </w.rf>
                 <form>ieguva</form>
                 <lemma>iegūt</lemma>
-                <tag>vmnist130an</tag>
+                <tag>vmnis130an</tag>
               </m.rf>
               <role>pred</role>
               <ord>3</ord>
@@ -7834,8 +7834,8 @@
                       <token>Vēlāk</token>
                     </w.rf>
                     <form>Vēlāk</form>
-                    <lemma>vēlāk</lemma>
-                    <tag>r0t</tag>
+                    <lemma>vēlu</lemma>
+                    <tag>rc</tag>
                   </m.rf>
                   <role>adv</role>
                   <ord>1</ord>
@@ -7886,7 +7886,7 @@
                 </w.rf>
                 <form>sauc</form>
                 <lemma>saukt</lemma>
-                <tag>vmnipt130an</tag>
+                <tag>vmnip130an</tag>
               </m.rf>
               <role>pred</role>
               <ord>3</ord>
@@ -7966,7 +7966,7 @@
                 </w.rf>
                 <form>dzīvoju</form>
                 <lemma>dzīvot</lemma>
-                <tag>vmnist21san</tag>
+                <tag>vmnis21san</tag>
               </m.rf>
               <role>pred</role>
               <ord>2</ord>
@@ -8018,7 +8018,7 @@
                         </w.rf>
                         <form>desmit</form>
                         <lemma>desmit</lemma>
-                        <tag>mcs0p0</tag>
+                        <tag>mc0p0</tag>
                       </m.rf>
                       <role>attr</role>
                       <ord>4</ord>
@@ -8032,7 +8032,7 @@
                         </w.rf>
                         <form>atpakaļ</form>
                         <lemma>atpakaļ</lemma>
-                        <tag>r0p</tag>
+                        <tag>r0</tag>
                       </m.rf>
                       <role>adv</role>
                       <ord>6</ord>
@@ -8117,7 +8117,7 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0is0030ay[modals00]</tag>
+                  <tag>vm0is030ay[modals00]</tag>
                   <children>
                     <node id="a-c68-zeeni-p42s1w4">
                       <m.rf id="m-c68-zeeni-p42s1w4">
@@ -8126,8 +8126,8 @@
                           <token>nevēlējās</token>
                         </w.rf>
                         <form>nevēlējās</form>
-                        <lemma>nevēlēties</lemma>
-                        <tag>voyisi230ay</tag>
+                        <lemma>vēlēties</lemma>
+                        <tag>voyis230ay</tag>
                       </m.rf>
                       <role>mod</role>
                       <ord>4</ord>
@@ -8140,7 +8140,7 @@
                         </w.rf>
                         <form>uzņemties</form>
                         <lemma>uzņemties</lemma>
-                        <tag>vmyn0t1000n</tag>
+                        <tag>vmyn01000n</tag>
                       </m.rf>
                       <role>basElem</role>
                       <ord>5</ord>
@@ -8167,7 +8167,7 @@
                                 </w.rf>
                                 <form>administratīvos</form>
                                 <lemma>administratīvs</lemma>
-                                <tag>armpayp</tag>
+                                <tag>ampayp</tag>
                               </m.rf>
                               <role>attr</role>
                               <ord>6</ord>
@@ -8251,7 +8251,7 @@
                       <children>
                         <xinfo>
                           <xtype>xNum</xtype>
-                          <tag>mcjmpn</tag>
+                          <tag>mcmpn</tag>
                           <children>
                             <node id="a-c68-zeeni-p43s1w5">
                               <m.rf id="m-c68-zeeni-p43s1w5">
@@ -8261,7 +8261,7 @@
                                 </w.rf>
                                 <form>simt</form>
                                 <lemma>simt</lemma>
-                                <tag>mcs0p0</tag>
+                                <tag>mc0p0</tag>
                               </m.rf>
                               <role>basElem</role>
                               <ord>5</ord>
@@ -8274,7 +8274,7 @@
                                 </w.rf>
                                 <form>divdesmit</form>
                                 <lemma>divdesmit</lemma>
-                                <tag>mcc0p0</tag>
+                                <tag>mc0p0</tag>
                               </m.rf>
                               <role>basElem</role>
                               <ord>6</ord>
@@ -8287,7 +8287,7 @@
                                 </w.rf>
                                 <form>septiņi</form>
                                 <lemma>septiņi</lemma>
-                                <tag>mcsmpn</tag>
+                                <tag>mcmpn</tag>
                               </m.rf>
                               <role>basElem</role>
                               <ord>7</ord>
@@ -8300,7 +8300,7 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0ip003ppn[passsmn]</tag>
+                  <tag>vm0ip03ppn[passsmn]</tag>
                   <children>
                     <node id="a-c68-zeeni-p43s1w2">
                       <m.rf id="m-c68-zeeni-p43s1w2">
@@ -8310,7 +8310,7 @@
                         </w.rf>
                         <form>top</form>
                         <lemma>tapt</lemma>
-                        <tag>vanipi130an</tag>
+                        <tag>vanip130an</tag>
                       </m.rf>
                       <role>auxVerb</role>
                       <ord>2</ord>
@@ -8366,7 +8366,7 @@
                     </w.rf>
                     <form>Atrast</form>
                     <lemma>atrast</lemma>
-                    <tag>vmnn0t1000n</tag>
+                    <tag>vmnn01000n</tag>
                   </m.rf>
                   <role>subj</role>
                   <ord>1</ord>
@@ -8389,7 +8389,7 @@
                           <children>
                             <xinfo>
                               <xtype>coordAnal</xtype>
-                              <tag>mcs0p0</tag>
+                              <tag>mc0p0</tag>
                               <children>
                                 <node id="a-c68-zeeni-p44s1w2">
                                   <m.rf id="m-c68-zeeni-p44s1w2">
@@ -8399,7 +8399,7 @@
                                     </w.rf>
                                     <form>piecus</form>
                                     <lemma>pieci</lemma>
-                                    <tag>mcsmpa</tag>
+                                    <tag>mcmpa</tag>
                                   </m.rf>
                                   <role>basElem</role>
                                   <ord>2</ord>
@@ -8412,7 +8412,7 @@
                                     </w.rf>
                                     <form>desmit</form>
                                     <lemma>desmit</lemma>
-                                    <tag>mcs0p0</tag>
+                                    <tag>mc0p0</tag>
                                   </m.rf>
                                   <role>basElem</role>
                                   <ord>3</ord>
@@ -8427,7 +8427,7 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0ip0030an[substsfn]</tag>
+                  <tag>vm0ip030an[substsfn]</tag>
                   <children>
                     <node id="a-c68-zeeni-p44s1w7">
                       <m.rf id="m-c68-zeeni-p44s1w7">
@@ -8466,7 +8466,7 @@
                         </w.rf>
                         <form>ir</form>
                         <lemma>būt</lemma>
-                        <tag>vcnipii30an</tag>
+                        <tag>vcnipi30an</tag>
                       </m.rf>
                       <role>auxVerb</role>
                       <ord>5</ord>
@@ -8604,7 +8604,7 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0ip003san[adjsfn]</tag>
+                  <tag>vm0ip03san[adjsfn]</tag>
                   <children>
                     <node id="a-c68-zeeni-p45s1w3">
                       <m.rf id="m-c68-zeeni-p45s1w3">
@@ -8614,7 +8614,7 @@
                         </w.rf>
                         <form>ir</form>
                         <lemma>būt</lemma>
-                        <tag>vcnipii30an</tag>
+                        <tag>vcnipi30an</tag>
                       </m.rf>
                       <role>auxVerb</role>
                       <ord>3</ord>
@@ -8680,7 +8680,7 @@
                 </w.rf>
                 <form>rīkosies</form>
                 <lemma>rīkoties</lemma>
-                <tag>vmyifi230an</tag>
+                <tag>vmyif230an</tag>
               </m.rf>
               <role>pred</role>
               <ord>6</ord>
@@ -8773,7 +8773,7 @@
                     </w.rf>
                     <form>atbilstoši</form>
                     <lemma>atbilstoši</lemma>
-                    <tag>r0m</tag>
+                    <tag>rp</tag>
                   </m.rf>
                   <role>adv</role>
                   <ord>7</ord>
@@ -8798,7 +8798,7 @@
                 </w.rf>
                 <form>radu</form>
                 <lemma>radīt</lemma>
-                <tag>vmnipt31san</tag>
+                <tag>vmnip31san</tag>
               </m.rf>
               <role>pred</role>
               <ord>2</ord>
@@ -8951,7 +8951,7 @@
                                 </w.rf>
                                 <form>noskurinājās</form>
                                 <lemma>noskurināties</lemma>
-                                <tag>vmyisi330an</tag>
+                                <tag>vmyis330an</tag>
                               </m.rf>
                               <role>crdPart</role>
                               <ord>2</ord>
@@ -8977,7 +8977,7 @@
                                 </w.rf>
                                 <form>nosprauslājās</form>
                                 <lemma>nosprauslāties</lemma>
-                                <tag>vmyisi230an</tag>
+                                <tag>vmyis230an</tag>
                               </m.rf>
                               <role>crdPart</role>
                               <ord>4</ord>
@@ -9025,7 +9025,7 @@
                                         </w.rf>
                                         <form>liels</form>
                                         <lemma>liels</lemma>
-                                        <tag>afmsnnp</tag>
+                                        <tag>amsnnp</tag>
                                       </m.rf>
                                       <role>attr</role>
                                       <ord>6</ord>
@@ -9059,7 +9059,7 @@
                         </w.rf>
                         <form>apsēdās</form>
                         <lemma>apsēsties</lemma>
-                        <tag>vmyist130an</tag>
+                        <tag>vmyis130an</tag>
                       </m.rf>
                       <role>crdPart</role>
                       <ord>9</ord>
@@ -9191,7 +9191,7 @@
                       <children>
                         <xinfo>
                           <xtype>xPred</xtype>
-                          <tag>vm0ip003pan[substsmn]</tag>
+                          <tag>vm0ip03pan[substsmn]</tag>
                           <children>
                             <node id="a-c68-zeeni-p49s1w4">
                               <m.rf id="m-c68-zeeni-p49s1w4">
@@ -9215,7 +9215,7 @@
                                     </w.rf>
                                     <form>lieli</form>
                                     <lemma>liels</lemma>
-                                    <tag>afmpnnp</tag>
+                                    <tag>ampnnp</tag>
                                   </m.rf>
                                   <role>attr</role>
                                   <ord>3</ord>
@@ -9230,7 +9230,7 @@
                                 </w.rf>
                                 <form>ir</form>
                                 <lemma>būt</lemma>
-                                <tag>vcnipii30an</tag>
+                                <tag>vcnipi30an</tag>
                               </m.rf>
                               <role>auxVerb</role>
                               <ord>2</ord>
@@ -9257,14 +9257,14 @@
                       <children>
                         <xinfo>
                           <xtype>xPred</xtype>
-                          <tag>vm0ip003pan[modalsmn]</tag>
+                          <tag>vm0ip03pan[modalsmn]</tag>
                           <children>
                             <node id="a-c68-zeeni-p49s1x4">
                               <role>basElem</role>
                               <children>
                                 <xinfo>
                                   <xtype>xPred</xtype>
-                                  <tag>vm0n0000p0n[adjsmn]</tag>
+                                  <tag>vm0n000p0n[adjsmn]</tag>
                                   <children>
                                     <node id="a-c68-zeeni-p49s1w7">
                                       <m.rf id="m-c68-zeeni-p49s1w7">
@@ -9274,7 +9274,7 @@
                                         </w.rf>
                                         <form>būt</form>
                                         <lemma>būt</lemma>
-                                        <tag>vcnn0ii000n</tag>
+                                        <tag>vcnn0i000n</tag>
                                       </m.rf>
                                       <role>auxVerb</role>
                                       <ord>7</ord>
@@ -9288,7 +9288,7 @@
                                         </w.rf>
                                         <form>plastiski</form>
                                         <lemma>plastisks</lemma>
-                                        <tag>afmpnnp</tag>
+                                        <tag>ampnnp</tag>
                                       </m.rf>
                                       <role>basElem</role>
                                       <ord>8</ord>
@@ -9305,7 +9305,7 @@
                                 </w.rf>
                                 <form>prot</form>
                                 <lemma>prast</lemma>
-                                <tag>vonipi130an</tag>
+                                <tag>vonip130an</tag>
                               </m.rf>
                               <role>mod</role>
                               <ord>6</ord>
@@ -9391,7 +9391,7 @@
                                     </w.rf>
                                     <form>arī</form>
                                     <lemma>arī</lemma>
-                                    <tag>cs</tag>
+                                    <tag>q</tag>
                                   </m.rf>
                                   <role>basElem</role>
                                   <ord>2</ord>
@@ -9408,7 +9408,7 @@
                             </w.rf>
                             <form>piedzīvoja</form>
                             <lemma>piedzīvot</lemma>
-                            <tag>vmnist230an</tag>
+                            <tag>vmnis230an</tag>
                           </m.rf>
                           <role>pred</role>
                           <ord>5</ord>
@@ -9460,7 +9460,7 @@
                                     </w.rf>
                                     <form>traģisku</form>
                                     <lemma>traģisks</lemma>
-                                    <tag>afmsanp</tag>
+                                    <tag>amsanp</tag>
                                   </m.rf>
                                   <role>attr</role>
                                   <ord>6</ord>
@@ -9510,7 +9510,7 @@
                             </node>
                             <xinfo>
                               <xtype>xPred</xtype>
-                              <tag>vm0is0030ay[modals00]</tag>
+                              <tag>vm0is030ay[modals00]</tag>
                               <children>
                                 <node id="a-c68-zeeni-p50s1w12">
                                   <m.rf id="m-c68-zeeni-p50s1w12">
@@ -9519,8 +9519,8 @@
                                       <token>nevarēja</token>
                                     </w.rf>
                                     <form>nevarēja</form>
-                                    <lemma>nevarēt</lemma>
-                                    <tag>vonisi330ay</tag>
+                                    <lemma>varēt</lemma>
+                                    <tag>vonis330ay</tag>
                                   </m.rf>
                                   <role>mod</role>
                                   <ord>12</ord>
@@ -9534,7 +9534,7 @@
                                     </w.rf>
                                     <form>pārdot</form>
                                     <lemma>pārdot</lemma>
-                                    <tag>vmnn0ti000n</tag>
+                                    <tag>vmnn0i000n</tag>
                                   </m.rf>
                                   <role>basElem</role>
                                   <ord>13</ord>
@@ -9627,7 +9627,7 @@
                             </w.rf>
                             <form>pavadīja</form>
                             <lemma>pavadīt</lemma>
-                            <tag>vmnist330an</tag>
+                            <tag>vmnis330an</tag>
                           </m.rf>
                           <role>pred</role>
                           <ord>24</ord>
@@ -9653,7 +9653,7 @@
                                     </w.rf>
                                     <form>lielāku</form>
                                     <lemma>liels</lemma>
-                                    <tag>afmsanc</tag>
+                                    <tag>amsanc</tag>
                                   </m.rf>
                                   <role>attr</role>
                                   <ord>19</ord>
@@ -9826,7 +9826,7 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0dp0030an[acts00]</tag>
+                  <tag>vm0dp030an[acts00]</tag>
                   <children>
                     <node id="a-c68-zeeni-p50s1w15">
                       <m.rf id="m-c68-zeeni-p50s1w15">
@@ -9836,7 +9836,7 @@
                         </w.rf>
                         <form>ir</form>
                         <lemma>būt</lemma>
-                        <tag>vcnipii30an</tag>
+                        <tag>vanipi30an</tag>
                       </m.rf>
                       <role>auxVerb</role>
                       <ord>15</ord>
@@ -9850,7 +9850,7 @@
                         </w.rf>
                         <form>jāatzīmē</form>
                         <lemma>atzīmēt</lemma>
-                        <tag>vmnd0t200an</tag>
+                        <tag>vmnd0200an</tag>
                       </m.rf>
                       <role>basElem</role>
                       <ord>16</ord>
@@ -9884,7 +9884,7 @@
           <pmctype>sent</pmctype>
           <children>
             <node id="a-c68-zeeni-p51s1x1">
-              <reduction>vm000000000</reduction>
+              <reduction>vm00000000</reduction>
               <role>pred</role>
               <children>
                 <node id="a-c68-zeeni-p51s1x2">
@@ -10001,7 +10001,7 @@
                                 </w.rf>
                                 <form>desmit</form>
                                 <lemma>desmit</lemma>
-                                <tag>mcs0p0</tag>
+                                <tag>mc0p0</tag>
                               </m.rf>
                               <role>attr</role>
                               <ord>6</ord>
@@ -10046,7 +10046,7 @@
                 </w.rf>
                 <form>izsmej</form>
                 <lemma>izsmiet</lemma>
-                <tag>vmnipt130an</tag>
+                <tag>vmnip130an</tag>
               </m.rf>
               <role>pred</role>
               <ord>6</ord>
@@ -10115,7 +10115,7 @@
                     </w.rf>
                     <form>nežēlīgi</form>
                     <lemma>nežēlīgi</lemma>
-                    <tag>rpm</tag>
+                    <tag>rp</tag>
                   </m.rf>
                   <role>adv</role>
                   <ord>5</ord>
@@ -10219,7 +10219,7 @@
                 </w.rf>
                 <form>rīkojās</form>
                 <lemma>rīkoties</lemma>
-                <tag>vmyisi230an</tag>
+                <tag>vmyis230an</tag>
               </m.rf>
               <role>pred</role>
               <ord>5</ord>
@@ -10252,7 +10252,7 @@
                             </w.rf>
                             <form>mācēja</form>
                             <lemma>mācēt</lemma>
-                            <tag>vmnist330an</tag>
+                            <tag>vmnis330an</tag>
                           </m.rf>
                           <role>pred</role>
                           <ord>8</ord>
@@ -10265,7 +10265,7 @@
                                 </w.rf>
                                 <form>kā</form>
                                 <lemma>kā</lemma>
-                                <tag>r0m</tag>
+                                <tag>r0</tag>
                               </m.rf>
                               <role>adv</role>
                               <ord>7</ord>
@@ -10334,7 +10334,7 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0ip0030an[modals00]</tag>
+                  <tag>vm0ip030an[modals00]</tag>
                   <children>
                     <node id="a-c68-zeeni-p54s1w2">
                       <m.rf id="m-c68-zeeni-p54s1w2">
@@ -10344,7 +10344,7 @@
                         </w.rf>
                         <form>māk</form>
                         <lemma>mācēt</lemma>
-                        <tag>vonipt330an</tag>
+                        <tag>vonip330an</tag>
                       </m.rf>
                       <role>mod</role>
                       <ord>2</ord>
@@ -10363,7 +10363,7 @@
                                 </w.rf>
                                 <form>slēpties</form>
                                 <lemma>slēpties</lemma>
-                                <tag>vmyn0i1000n</tag>
+                                <tag>vmyn01000n</tag>
                               </m.rf>
                               <role>crdPart</role>
                               <ord>3</ord>
@@ -10373,7 +10373,7 @@
                               <children>
                                 <xinfo>
                                   <xtype>xPred</xtype>
-                                  <tag>vm0n0000s0n[adjsmn]</tag>
+                                  <tag>vm0n000s0n[adjsmn]</tag>
                                   <children>
                                     <node id="a-c68-zeeni-p54s1w5">
                                       <m.rf id="m-c68-zeeni-p54s1w5">
@@ -10383,7 +10383,7 @@
                                         </w.rf>
                                         <form>būt</form>
                                         <lemma>būt</lemma>
-                                        <tag>vcnn00i000n</tag>
+                                        <tag>vcnn0i000n</tag>
                                       </m.rf>
                                       <role>auxVerb</role>
                                       <ord>5</ord>
@@ -10396,7 +10396,7 @@
                                           <no_space_after>1</no_space_after>
                                         </w.rf>
                                         <form>nemanāms</form>
-                                        <lemma>nemanīt</lemma>
+                                        <lemma>manīt</lemma>
                                         <tag>vmnpdmsnppnpy</tag>
                                       </m.rf>
                                       <role>basElem</role>
@@ -10468,14 +10468,14 @@
                             </w.rf>
                             <form>tāpēc</form>
                             <lemma>tāpēc</lemma>
-                            <tag>r0c</tag>
+                            <tag>r0</tag>
                           </m.rf>
                           <role>adv</role>
                           <ord>5</ord>
                         </node>
                         <xinfo>
                           <xtype>xPred</xtype>
-                          <tag>vm0ip003spy[passsmn]</tag>
+                          <tag>vm0ip03spy[passsmn]</tag>
                           <children>
                             <node id="a-c68-zeeni-p54s2w6">
                               <m.rf id="m-c68-zeeni-p54s2w6">
@@ -10485,7 +10485,7 @@
                                 </w.rf>
                                 <form>netiek</form>
                                 <lemma>netikt</lemma>
-                                <tag>vanipi130ay</tag>
+                                <tag>vanip130ay</tag>
                               </m.rf>
                               <role>auxVerb</role>
                               <ord>6</ord>
@@ -10513,7 +10513,7 @@
                       <children>
                         <xinfo>
                           <xtype>xPred</xtype>
-                          <tag>vm0ip0030an[modals00]</tag>
+                          <tag>vm0ip030an[modals00]</tag>
                           <children>
                             <node id="a-c68-zeeni-p54s2w2">
                               <m.rf id="m-c68-zeeni-p54s2w2">
@@ -10523,7 +10523,7 @@
                                 </w.rf>
                                 <form>māk</form>
                                 <lemma>mācēt</lemma>
-                                <tag>vonipt330an</tag>
+                                <tag>vonip330an</tag>
                               </m.rf>
                               <role>mod</role>
                               <ord>2</ord>
@@ -10536,7 +10536,7 @@
                                 </w.rf>
                                 <form>slēpties</form>
                                 <lemma>slēpties</lemma>
-                                <tag>vmyn0i1000n</tag>
+                                <tag>vmyn01000n</tag>
                               </m.rf>
                               <role>basElem</role>
                               <ord>3</ord>
@@ -10617,7 +10617,7 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0is003san[substsmn]</tag>
+                  <tag>vm0is03san[substsmn]</tag>
                   <children>
                     <node id="a-c68-zeeni-p54s3x2">
                       <role>basElem</role>
@@ -10683,7 +10683,7 @@
                                 </w.rf>
                                 <form>bija</form>
                                 <lemma>būt</lemma>
-                                <tag>vcnisii30an</tag>
+                                <tag>vcnisi30an</tag>
                               </m.rf>
                               <role>crdPart</role>
                               <ord>2</ord>
@@ -10709,7 +10709,7 @@
                                 </w.rf>
                                 <form>palika</form>
                                 <lemma>palikt</lemma>
-                                <tag>vtnisi130an</tag>
+                                <tag>vcnis130an</tag>
                               </m.rf>
                               <role>crdPart</role>
                               <ord>4</ord>
@@ -10758,7 +10758,7 @@
                     </w.rf>
                     <form>noteikt</form>
                     <lemma>noteikt</lemma>
-                    <tag>vmnn0t1000n</tag>
+                    <tag>vmnn01000n</tag>
                   </m.rf>
                   <role>subj</role>
                   <ord>4</ord>
@@ -10789,7 +10789,7 @@
                                   <coordtype>crdParts</coordtype>
                                   <children>
                                     <node id="a-c68-zeeni-p55s1x4">
-                                      <reduction>vmyipi230an(iezīmējas)</reduction>
+                                      <reduction>vmyip230an(iezīmējas)</reduction>
                                       <role>crdPart</role>
                                       <children>
                                         <node id="a-c68-zeeni-p55s1w6">
@@ -10828,7 +10828,7 @@
                                         </w.rf>
                                         <form>iezīmējas</form>
                                         <lemma>iezīmēties</lemma>
-                                        <tag>vmyipi230an</tag>
+                                        <tag>vmyip230an</tag>
                                       </m.rf>
                                       <role>crdPart</role>
                                       <ord>15</ord>
@@ -10883,7 +10883,7 @@
                                                 </w.rf>
                                                 <form>izmaiņu</form>
                                                 <lemma>izmaiņa</lemma>
-                                                <tag>ncfdg4</tag>
+                                                <tag>ncfpg4</tag>
                                               </m.rf>
                                               <role>attr</role>
                                               <ord>18</ord>
@@ -10967,7 +10967,7 @@
                                                     </w.rf>
                                                     <form>kardiovaskulārās</form>
                                                     <lemma>kardiovaskulārs</lemma>
-                                                    <tag>affsgyp</tag>
+                                                    <tag>afsgyp</tag>
                                                   </m.rf>
                                                   <role>attr</role>
                                                   <ord>11</ord>
@@ -11003,7 +11003,7 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0is003san[substsmn]</tag>
+                  <tag>vm0is03san[substsmn]</tag>
                   <children>
                     <node id="a-c68-zeeni-p55s1w2">
                       <m.rf id="m-c68-zeeni-p55s1w2">
@@ -11041,7 +11041,7 @@
                         </w.rf>
                         <form>bija</form>
                         <lemma>būt</lemma>
-                        <tag>vcnisii30an</tag>
+                        <tag>vcnisi30an</tag>
                       </m.rf>
                       <role>auxVerb</role>
                       <ord>3</ord>
@@ -11163,7 +11163,7 @@
                                 </w.rf>
                                 <form>nav</form>
                                 <lemma>būt</lemma>
-                                <tag>vmnipii30ay</tag>
+                                <tag>vmnipi30ay</tag>
                               </m.rf>
                               <role>pred</role>
                               <ord>13</ord>
@@ -11222,7 +11222,7 @@
                                                 </w.rf>
                                                 <form>patieso</form>
                                                 <lemma>patiess</lemma>
-                                                <tag>affsayp</tag>
+                                                <tag>afsayp</tag>
                                               </m.rf>
                                               <role>attr</role>
                                               <ord>8</ord>
@@ -11235,7 +11235,7 @@
                                                 </w.rf>
                                                 <form>iekšējo</form>
                                                 <lemma>iekšējs</lemma>
-                                                <tag>arfsayp</tag>
+                                                <tag>afsayp</tag>
                                               </m.rf>
                                               <role>attr</role>
                                               <ord>9</ord>
@@ -11254,7 +11254,7 @@
                                     </w.rf>
                                     <form>sen</form>
                                     <lemma>sen</lemma>
-                                    <tag>r0t</tag>
+                                    <tag>rp</tag>
                                   </m.rf>
                                   <role>adv</role>
                                   <ord>12</ord>
@@ -11267,7 +11267,7 @@
                                         </w.rf>
                                         <form>jau</form>
                                         <lemma>jau</lemma>
-                                        <tag>r0t</tag>
+                                        <tag>r0</tag>
                                       </m.rf>
                                       <role>adv</role>
                                       <ord>11</ord>
@@ -11339,14 +11339,14 @@
                                     </w.rf>
                                     <form>vienmēr</form>
                                     <lemma>vienmēr</lemma>
-                                    <tag>r0t</tag>
+                                    <tag>r0</tag>
                                   </m.rf>
                                   <role>adv</role>
                                   <ord>19</ord>
                                 </node>
                                 <xinfo>
                                   <xtype>xPred</xtype>
-                                  <tag>vm0ip001san[modalpfn]</tag>
+                                  <tag>vm0ip01san[modalpfn]</tag>
                                   <children>
                                     <node id="a-c68-zeeni-p56s1w24">
                                       <m.rf id="m-c68-zeeni-p56s1w24">
@@ -11356,7 +11356,7 @@
                                         </w.rf>
                                         <form>paturēt</form>
                                         <lemma>paturēt</lemma>
-                                        <tag>vmnn0t3000n</tag>
+                                        <tag>vmnn03000n</tag>
                                       </m.rf>
                                       <role>basElem</role>
                                       <ord>24</ord>
@@ -11395,7 +11395,7 @@
                                       <children>
                                         <xinfo>
                                           <xtype>xPred</xtype>
-                                          <tag>vo0ip001san[actpfn]</tag>
+                                          <tag>vo0ip01san[actpfn]</tag>
                                           <children>
                                             <node id="a-c68-zeeni-p56s1w20">
                                               <m.rf id="m-c68-zeeni-p56s1w20">
@@ -11405,7 +11405,7 @@
                                                 </w.rf>
                                                 <form>esmu</form>
                                                 <lemma>būt</lemma>
-                                                <tag>vcnipii1san</tag>
+                                                <tag>vanipi1san</tag>
                                               </m.rf>
                                               <role>auxVerb</role>
                                               <ord>20</ord>
@@ -11541,7 +11541,7 @@
                                 </node>
                                 <xinfo>
                                   <xtype>xPred</xtype>
-                                  <tag>vm0ip003san[substsfn]</tag>
+                                  <tag>vm0ip03san[substsfn]</tag>
                                   <children>
                                     <node id="a-c68-zeeni-p57s1w7">
                                       <m.rf id="m-c68-zeeni-p57s1w7">
@@ -11551,7 +11551,7 @@
                                         </w.rf>
                                         <form>ir</form>
                                         <lemma>būt</lemma>
-                                        <tag>vcnipii30an</tag>
+                                        <tag>vcnipi30an</tag>
                                       </m.rf>
                                       <role>auxVerb</role>
                                       <ord>7</ord>
@@ -11598,7 +11598,7 @@
                                 </w.rf>
                                 <form>stāv</form>
                                 <lemma>stāvēt</lemma>
-                                <tag>vmnipi330an</tag>
+                                <tag>vmnip330an</tag>
                               </m.rf>
                               <role>pred</role>
                               <ord>3</ord>
@@ -11734,7 +11734,7 @@
                                 </w.rf>
                                 <form>ir</form>
                                 <lemma>būt</lemma>
-                                <tag>vmnipii30an</tag>
+                                <tag>vmnipi30an</tag>
                               </m.rf>
                               <role>pred</role>
                               <ord>7</ord>
@@ -11772,7 +11772,7 @@
                                 </w.rf>
                                 <form>stāv</form>
                                 <lemma>stāvēt</lemma>
-                                <tag>vmnipi330an</tag>
+                                <tag>vmnip330an</tag>
                               </m.rf>
                               <role>pred</role>
                               <ord>3</ord>
@@ -11929,7 +11929,7 @@
                             </node>
                             <xinfo>
                               <xtype>xPred</xtype>
-                              <tag>vm0ip002san[pronoms0n]</tag>
+                              <tag>vm0ip02san[pronoms0n]</tag>
                               <children>
                                 <node id="a-c68-zeeni-p58s1w5">
                                   <m.rf id="m-c68-zeeni-p58s1w5">
@@ -11953,7 +11953,7 @@
                                     </w.rf>
                                     <form>esi</form>
                                     <lemma>būt</lemma>
-                                    <tag>vcnipii2san</tag>
+                                    <tag>vcnipi2san</tag>
                                   </m.rf>
                                   <role>auxVerb</role>
                                   <ord>8</ord>
@@ -11994,7 +11994,7 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0ip0030ay[adjsmn]</tag>
+                  <tag>vm0ip030ay[adjsmn]</tag>
                   <children>
                     <node id="a-c68-zeeni-p58s1w2">
                       <m.rf id="m-c68-zeeni-p58s1w2">
@@ -12003,8 +12003,8 @@
                           <token>netiek</token>
                         </w.rf>
                         <form>netiek</form>
-                        <lemma>netikt</lemma>
-                        <tag>vtnipi130ay</tag>
+                        <lemma>tikt</lemma>
+                        <tag>vcnip130ay</tag>
                       </m.rf>
                       <role>auxVerb</role>
                       <ord>2</ord>
@@ -12018,7 +12018,7 @@
                         </w.rf>
                         <form>gudrs</form>
                         <lemma>gudrs</lemma>
-                        <tag>afmsnnp</tag>
+                        <tag>amsnnp</tag>
                       </m.rf>
                       <role>basElem</role>
                       <ord>3</ord>
@@ -12070,7 +12070,7 @@
                 </node>
                 <xinfo>
                   <xtype>xPred</xtype>
-                  <tag>vm0is003san[passsfn]</tag>
+                  <tag>vm0is03san[passsfn]</tag>
                   <children>
                     <node id="a-c68-zeeni-p58s2w4">
                       <m.rf id="m-c68-zeeni-p58s2w4">
@@ -12080,7 +12080,7 @@
                         </w.rf>
                         <form>tapa</form>
                         <lemma>tapt</lemma>
-                        <tag>vanisi130an</tag>
+                        <tag>vanis130an</tag>
                       </m.rf>
                       <role>auxVerb</role>
                       <ord>4</ord>
@@ -12183,7 +12183,7 @@
                   <role>subj</role>
                   <ord>5</ord>
                   <children>
-                    <node id="a-c68-zeeni-p58s3x3">
+                    <node id="a-c68-zeeni-p58s3x4">
                       <role>attr</role>
                       <children>
                         <xinfo>
@@ -12230,7 +12230,7 @@
                     </w.rf>
                     <form>vēl</form>
                     <lemma>vēl</lemma>
-                    <tag>r0t</tag>
+                    <tag>r0</tag>
                   </m.rf>
                   <role>adv</role>
                   <ord>6</ord>
@@ -12240,7 +12240,7 @@
                   <children>
                     <xinfo>
                       <xtype>xPrep</xtype>
-                      <tag>affsanp[pre]</tag>
+                      <tag>afsanp[pre]</tag>
                       <children>
                         <node id="a-c68-zeeni-p58s3w9">
                           <m.rf id="m-c68-zeeni-p58s3w9">
@@ -12263,7 +12263,7 @@
                             </w.rf>
                             <form>nevēlamu</form>
                             <lemma>nevēlams</lemma>
-                            <tag>affsanp</tag>
+                            <tag>afsanp</tag>
                           </m.rf>
                           <role>basElem</role>
                           <ord>10</ord>
@@ -12272,39 +12272,7 @@
                     </xinfo>
                   </children>
                 </node>
-                <xinfo>
-                  <xtype>xPred</xtype>
-                  <tag>vm0is003san[passsmn]</tag>
-                  <children>
-                    <node id="a-c68-zeeni-p58s3w7">
-                      <m.rf id="m-c68-zeeni-p58s3w7">
-                        <src.rf>semi-automatic</src.rf>
-                        <w.rf id="w-c68-zeeni-p58w22">
-                          <token>tika</token>
-                        </w.rf>
-                        <form>tika</form>
-                        <lemma>tikt</lemma>
-                        <tag>vanisi130an</tag>
-                      </m.rf>
-                      <role>auxVerb</role>
-                      <ord>7</ord>
-                    </node>
-                    <node id="a-c68-zeeni-p58s3w8">
-                      <m.rf id="m-c68-zeeni-p58s3w8">
-                        <src.rf>semi-automatic</src.rf>
-                        <w.rf id="w-c68-zeeni-p58w23">
-                          <token>uzskatīts</token>
-                        </w.rf>
-                        <form>uzskatīts</form>
-                        <lemma>uzskatīt</lemma>
-                        <tag>vmnpdmsnpsnpn</tag>
-                      </m.rf>
-                      <role>basElem</role>
-                      <ord>8</ord>
-                    </node>
-                  </children>
-                </xinfo>
-                <node id="a-c68-zeeni-p58s3x4">
+                <node id="a-c68-zeeni-p58s3x3">
                   <role>adv</role>
                   <children>
                     <coordinfo>
@@ -12354,6 +12322,38 @@
                     </coordinfo>
                   </children>
                 </node>
+                <xinfo>
+                  <xtype>xPred</xtype>
+                  <tag>vm0is03san[passsmn]</tag>
+                  <children>
+                    <node id="a-c68-zeeni-p58s3w7">
+                      <m.rf id="m-c68-zeeni-p58s3w7">
+                        <src.rf>semi-automatic</src.rf>
+                        <w.rf id="w-c68-zeeni-p58w22">
+                          <token>tika</token>
+                        </w.rf>
+                        <form>tika</form>
+                        <lemma>tikt</lemma>
+                        <tag>vanis130an</tag>
+                      </m.rf>
+                      <role>auxVerb</role>
+                      <ord>7</ord>
+                    </node>
+                    <node id="a-c68-zeeni-p58s3w8">
+                      <m.rf id="m-c68-zeeni-p58s3w8">
+                        <src.rf>semi-automatic</src.rf>
+                        <w.rf id="w-c68-zeeni-p58w23">
+                          <token>uzskatīts</token>
+                        </w.rf>
+                        <form>uzskatīts</form>
+                        <lemma>uzskatīt</lemma>
+                        <tag>vmnpdmsnpsnpn</tag>
+                      </m.rf>
+                      <role>basElem</role>
+                      <ord>8</ord>
+                    </node>
+                  </children>
+                </xinfo>
               </children>
             </node>
             <node id="a-c68-zeeni-p58s3w14">
@@ -12388,7 +12388,7 @@
                 </w.rf>
                 <form>būšu</form>
                 <lemma>būt</lemma>
-                <tag>vmnifii1san</tag>
+                <tag>vmnifi1san</tag>
               </m.rf>
               <role>pred</role>
               <ord>6</ord>
@@ -12414,7 +12414,7 @@
                                     </w.rf>
                                     <form>Liels</form>
                                     <lemma>liels</lemma>
-                                    <tag>afmsnnp</tag>
+                                    <tag>amsnnp</tag>
                                   </m.rf>
                                   <role>basElem</role>
                                   <ord>1</ord>
@@ -12428,7 +12428,7 @@
                                     </w.rf>
                                     <form>tapdams</form>
                                     <lemma>tapt</lemma>
-                                    <tag>vtnppmsn0000n</tag>
+                                    <tag>vcnppmsn0000n</tag>
                                   </m.rf>
                                   <role>auxVerb</role>
                                   <ord>2</ord>
