@@ -172,33 +172,33 @@ public class DepRelLogic
 		if (LvtbXTypes.XPRED.equals(parentXChildType) ||
 				LvtbXTypes.XPRED.equals(ancXChildType))
 		{
-			if (parentTag.matches("v..[^p].....p.*|v..pd...p.*|v[^\\[]*\\[pas.*"))
+			if (parentTag.matches("v..[^p]....p.*|v..pd...p.*|v[^\\[]*\\[pas.*"))
 				return Tuple.of(resRolePassive, null);
 			if (parentTag.matches("v.*") && isParentRealVerbal ||
-					parentTag.matches("v..[^pn].....a.*|v[^\\[]+\\[(act|subst|ad[jv]|pronom).*"))
+					parentTag.matches("v..[^pn]....a.*|v[^\\[]+\\[(act|subst|ad[jv]|pronom).*"))
 				return Tuple.of(resRoleActive, null);
 
 			String ancestorTag = pmlEffAncestor.getAnyTag();
-			if (ancestorTag.matches("v..[^p].....p.*|v..pd...p.*|v[^\\[]*\\[pas.*"))
+			if (ancestorTag.matches("v..[^p]....p.*|v..pd...p.*|v[^\\[]*\\[pas.*"))
 				return Tuple.of(resRolePassive, null);
 			if (ancestorTag.matches("v.*") && isParentRealVerbal ||
-					parentTag.matches("v..[^pn].....a.*|v[^\\[]+\\[(act|subst|ad[jv]|pronom).*"))
+					parentTag.matches("v..[^pn]....a.*|v[^\\[]+\\[(act|subst|ad[jv]|pronom).*"))
 				return Tuple.of(resRoleActive, null);
 		}
 
 		// Parent is simple predicate/spc/basElem
 		else
 		{
-			if (parentTag.matches("v..[^p].....p.*|v..pd...p.*"))
+			if (parentTag.matches("v..[^p]....p.*|v..pd...p.*"))
 				return Tuple.of(resRolePassive, null);
-			//if (parentTag.matches("v..[^p].....a.*|v..pd...a.*|v..pu.*|v..n.*"))
+			//if (parentTag.matches("v..[^p]....a.*|v..pd...a.*|v..pu.*|v..n.*"))
 			if (parentTag.matches("v.*"))
 				return Tuple.of(resRoleActive, null);
 
 			String reduction = parent.getReduction();
 			if (reduction != null && !reduction.isEmpty())
 			{
-				if (reduction.matches("v..[^p].....p.*|v..pd...p.*"))
+				if (reduction.matches("v..[^p]....p.*|v..pd...p.*"))
 					return Tuple.of(resRolePassive, null);
 				if (reduction.matches("v.*"))
 					return Tuple.of(resRoleActive, null);
@@ -221,8 +221,8 @@ public class DepRelLogic
 			if (LvtbXTypes.XPREP.matches(constLabel)) return Tuple.of(UDv2Relations.IOBJ, null);
 		}
 		if (tag.matches(".*?\\[(pre|post).*]")) return Tuple.of(UDv2Relations.IOBJ, null);
-		if (tag.matches("[na]...a.*|[pm]....a.*|v..p...a.*")) return Tuple.of(UDv2Relations.OBJ, null);
-		if (tag.matches("[na]...n.*|[pm]....n.*|v..p...n.*") && parentTag.matches("v..d.*"))
+		if (tag.matches("a..a.*|[nm]...a.*|p....a.*|v..p...a.*")) return Tuple.of(UDv2Relations.OBJ, null);
+		if (tag.matches("a..n.*|[nm]...n.*|p....n.*|v..p...n.*") && parentTag.matches("v..d.*"))
 			return Tuple.of(UDv2Relations.OBJ, null);
 		return Tuple.of(UDv2Relations.IOBJ, null);
 	}
@@ -269,16 +269,16 @@ public class DepRelLogic
 			if (basElems.size() > 1)
 				StandardLogger.l.doInsentenceWarning(String.format(
 						"\"%s\" has multiple \"%s\".", pmcType, LvtbRoles.BASELEM));
-			String basElemTag = basElems.get(0).getAnyTag();
-			PmlANode basElemPhrase = basElems.get(0).getPhraseNode();
+			String basElemTag = basElems.getFirst().getAnyTag();
+			PmlANode basElemPhrase = basElems.getFirst().getPhraseNode();
 			String basElemXType = basElemPhrase == null
 					? null
-					: basElems.get(0).getPhraseType();
+					: basElems.getFirst().getPhraseType();
 
 			// SPC with pmc-ed xPrep
 			if (basElemPhrase != null && basElemPhrase.getNodeType() == PmlANode.Type.X
 					&& LvtbXTypes.XPREP.equals(basElemXType))
-				return pmcXPrepSpcToUD(basElems.get(0), basElemPhrase, parentTag);
+				return pmcXPrepSpcToUD(basElems.getFirst(), basElemPhrase, parentTag);
 
 			// SPC with pmc-ed xSimile
 			if (basElemPhrase != null && basElemPhrase.getNodeType() == PmlANode.Type.X
@@ -291,7 +291,7 @@ public class DepRelLogic
 				return Tuple.of(UDv2Relations.ADVCL, null);
 			// Nominal SPC
 			if (basElemTag.matches("n.*|y[np].*"))
-				return pmcNominalSpcToUD(node, parent, basElems.get(0),
+				return pmcNominalSpcToUD(node, parent, basElems.getFirst(),
 						basElemPhrase, tag, parentTag);
 			// Declensible participle SPC
 			if (basElemTag.matches("v..pd.*") && parentTag.matches("v..([^p]|p[^d])*"))
@@ -349,9 +349,9 @@ public class DepRelLogic
 					xType, node.getId(), LvtbRoles.BASELEM));
 			return Tuple.of(UDv2Relations.DEP, null);
 		}
-		String baseElemTag = basElems.get(0).getAnyTag();
-		PmlMNode prepM = preps.get(0).getM();
-		String prepRed = preps.get(0).getReduction();
+		String baseElemTag = basElems.getFirst().getAnyTag();
+		PmlMNode prepM = preps.getFirst().getM();
+		String prepRed = preps.getFirst().getReduction();
 		// prepM is null in the rare cases when prep is coordinated.
 		String prepLemma = prepM == null ? null : prepM.getLemma();
 		if (prepRed != null && !prepRed.isEmpty()) prepLemma = null;
@@ -377,8 +377,8 @@ public class DepRelLogic
 			StandardLogger.l.doInsentenceWarning(String.format(
 					"\"%s\" with ID \"%s\" has multiple \"%s\".",
 					basElemXType, basElem.getId(), LvtbRoles.PREP));
-		String prepLemma = preps.get(0).getM().getLemma();
-		String prepRed = preps.get(0).getReduction();
+		String prepLemma = preps.getFirst().getM().getLemma();
+		String prepRed = preps.getFirst().getReduction();
 		if (prepRed != null && !prepRed.isEmpty()) prepLemma = null;
 
 		// SPC with xPrep with nominal parent
@@ -463,9 +463,9 @@ public class DepRelLogic
 						if (basElems.size() > 1)
 							StandardLogger.l.doInsentenceWarning(String.format(
 									"\"%s\" has multiple \"%s\".", parentPhraseType, LvtbRoles.BASELEM));
-						PmlMNode basM = basElems.get(0).getM();
+						PmlMNode basM = basElems.getFirst().getM();
 						parentLemma = basM == null ? null : basM.getLemma();
-						if (parentLemma == null) parentLemma = basElems.get(0).getReductionLemma();
+						if (parentLemma == null) parentLemma = basElems.getFirst().getReductionLemma();
 					}
 				}
 			}
@@ -480,7 +480,7 @@ public class DepRelLogic
 		}
 
 		// Genitives.
-		if (tag.matches("[na]...[g].*|[pm]....[g].*|v..p...[g].*") && !parentTag.matches("[np].*|y[np].*"))
+		if (tag.matches("a..[g].*|[nm]...[g].*|p....[g].*|v..p...[g].*") && !parentTag.matches("[np].*|y[np].*"))
 			return Tuple.of(UDv2Relations.OBL, UDv2Feat.CASE_GEN.value.toLowerCase());
 		if (tag.matches("x.*|y[npa].*") && parentTag.matches("v..p....ps.*"))
 			return Tuple.of(UDv2Relations.OBL, null);
@@ -691,12 +691,12 @@ public class DepRelLogic
 			if (parentXChild != null && LvtbXTypes.XPRED.equals(parentXChild.getPhraseType()) ||
 					ancXChild != null && LvtbXTypes.XPRED.equals(ancXChild.getPhraseType()))
 			{
-				if (parentTag.matches("v..[^p].....p.*|v.*?\\[pas.*"))
+				if (parentTag.matches("v..[^p]....p.*|v.*?\\[pas.*"))
 					return Tuple.of(UDv2Relations.CSUBJ_PASS, null);
 				if (parentTag.matches("v.*"))
 					return Tuple.of(UDv2Relations.CSUBJ, null);
 				String ancestorTag = pmlEffAncestor.getAnyTag();
-				if (ancestorTag.matches("v..[^p].....p.*|v.*?\\[pas.*"))
+				if (ancestorTag.matches("v..[^p]....p.*|v.*?\\[pas.*"))
 					return Tuple.of(UDv2Relations.CSUBJ_PASS, null);
 				if (ancestorTag.matches("v.*"))
 					return Tuple.of(UDv2Relations.CSUBJ, null);
@@ -704,9 +704,9 @@ public class DepRelLogic
 			// Parent is simple predicate
 			else
 			{
-				if (parentTag.matches("v..[^p].....a.*|v..n.*"))
+				if (parentTag.matches("v..[^p]....a.*|v..n.*"))
 					return Tuple.of(UDv2Relations.CSUBJ, null);
-				if (parentTag.matches("v..[^p].....p.*"))
+				if (parentTag.matches("v..[^p]....p.*"))
 					return Tuple.of(UDv2Relations.CSUBJ_PASS, null);
 			}
 		} else if (LvtbRoles.SUBJ.equals(parent.getEffectiveLabel()))
@@ -736,11 +736,11 @@ public class DepRelLogic
 					"\"%s\" has multiple \"%s\".", LvtbPmcTypes.INSPMC, LvtbRoles.BASELEM));
 		if (basElems != null && !basElems.isEmpty())
 		{
-			String tag = basElems.get(0).getAnyTag();
+			String tag = basElems.getFirst().getAnyTag();
 			if (tag != null && tag.matches("z.*"))
 				return Tuple.of(UDv2Relations.PUNCT, null);
 
-			PmlANode basPhrase = basElems.get(0).getPhraseNode();
+			PmlANode basPhrase = basElems.getFirst().getPhraseNode();
 			String coordType = basPhrase == null || basPhrase.getNodeType() != PmlANode.Type.COORD
 					? null
 					: basPhrase.getPhraseType();
@@ -748,7 +748,7 @@ public class DepRelLogic
 				return Tuple.of(UDv2Relations.PARATAXIS, null);
 		}
 
-		// Insertions in parenthesis () are parataxis.
+		// Insertions in parentheses () are parataxis.
 		List<PmlANode> puncts = phrase.getChildren(LvtbRoles.PUNCT);
 		if (puncts != null) for (PmlANode p : puncts)
 		{
@@ -831,7 +831,7 @@ public class DepRelLogic
 			// Parent is complex predicate
 			if (LvtbXTypes.XPRED.equals(parentXChildType))// || LvtbXTypes.XPRED.equals(ancXChildType))
 			{
-				if (parentTag.matches("v..[^p].....p.*|v[^\\[]*\\[pas.*|v..pd...p.*"))
+				if (parentTag.matches("v..[^p]....p.*|v[^\\[]*\\[pas.*|v..pd...p.*"))
 					return Tuple.of(resRolePassive, null);
 				if (parentTag.matches("v.*"))
 					return Tuple.of(resRoleActive, null);
@@ -839,7 +839,7 @@ public class DepRelLogic
 			// Parent is simple predicate or simple part of something like predicate
 			else
 			{
-				if (parentTag.matches("v..[^p].....p.*|v..pd...p.*"))
+				if (parentTag.matches("v..[^p]....p.*|v..pd...p.*"))
 					return Tuple.of(resRolePassive, null);
 				if (parentTag.matches("v.*|[nampxy].*|[rci].*|y[npa].*]"))
 					return Tuple.of(resRoleActive, null);
@@ -847,7 +847,7 @@ public class DepRelLogic
 				String reduction = parent.getReduction();
 				if (reduction != null && !reduction.isEmpty())
 				{
-					if (reduction.matches("v..[^p].....p.*|v..pd...p.*"))
+					if (reduction.matches("v..[^p]....p.*|v..pd...p.*"))
 						return Tuple.of(resRolePassive, null);
 					if (reduction.matches("v.*|[nampxy].*|[rci].*|y[npa].*]"))
 						return Tuple.of(resRoleActive, null);

@@ -28,28 +28,28 @@ public class FeatsLogic
 		if (lemma == null) lemma = ""; // To avoid null pointer exceptions.
 
 		// Inflectional features: nominal
-		if (xpostag.matches("[na].m.*|v..p.m.*|[pm]..m.*")) res.add(UDv2Feat.GENDER_MASC);
-		if (xpostag.matches("[na].f.*|v..p.f.*|[pm]..f.*")) res.add(UDv2Feat.GENDER_FEM);
+		if (xpostag.matches("[nm].m.*|am.*|v..p.m.*|p..m.*")) res.add(UDv2Feat.GENDER_MASC);
+		if (xpostag.matches("[nm].f.*|af.*|v..p.f.*|p..f.*")) res.add(UDv2Feat.GENDER_FEM);
 
-		if (xpostag.matches("[na]..s.*|v..[^p]....s.*|v..p..s.*|[pm]...s.*")) res.add(UDv2Feat.NUMBER_SING);
-		if (xpostag.matches("[na]..p.*|v..[^p]....p.*|v..p..p.*|[pm]...p.*")) res.add(UDv2Feat.NUMBER_PLUR);
+		if (xpostag.matches("[nm]..s.*|a.s.*|v..[^p]...s.*|v..p..s.*|p...s.*")) res.add(UDv2Feat.NUMBER_SING);
+		if (xpostag.matches("[nm]..p.*|a.p.*|v..[^p]...p.*|v..p..p.*|p...p.*")) res.add(UDv2Feat.NUMBER_PLUR);
 		if (xpostag.matches("n..d.*")) res.add(UDv2Feat.NUMBER_PTAN); // Fuzzy borders.
 		if (xpostag.matches("n..v.*")) res.add(UDv2Feat.NUMBER_COLL); // Fuzzy borders.
 
-		if (xpostag.matches("[na]...n.*|v..p...n.*|[pm]....n.*")) res.add(UDv2Feat.CASE_NOM);
-		if (xpostag.matches("[na]...a.*|v..p...a.*|[pm]....a.*")) res.add(UDv2Feat.CASE_ACC);
-		if (xpostag.matches("[na]...d.*|v..p...d.*|[pm]....d.*")) res.add(UDv2Feat.CASE_DAT);
-		if (xpostag.matches("[na]...g.*|v..p...g.*|[pm]....g.*")) res.add(UDv2Feat.CASE_GEN);
-		if (xpostag.matches("[na]...l.*|v..p...l.*|[pm]....l.*")) res.add(UDv2Feat.CASE_LOC);
-		if (xpostag.matches("[na]...v.*|v..p...v.*")) res.add(UDv2Feat.CASE_VOC);
+		if (xpostag.matches("[nm]...n.*|a..n.*|v..p...n.*|p....n.*")) res.add(UDv2Feat.CASE_NOM);
+		if (xpostag.matches("[nm]...a.*|a..a.*|v..p...a.*|p....a.*")) res.add(UDv2Feat.CASE_ACC);
+		if (xpostag.matches("[nm]...d.*|a..d.*|v..p...d.*|p....d.*")) res.add(UDv2Feat.CASE_DAT);
+		if (xpostag.matches("[nm]...g.*|a..g.*|v..p...g.*|p....g.*")) res.add(UDv2Feat.CASE_GEN);
+		if (xpostag.matches("[nm]...l.*|a..l.*|v..p...l.*|p....l.*")) res.add(UDv2Feat.CASE_LOC);
+		if (xpostag.matches("[nm]...v.*|a..v.*|v..p...v.*")) res.add(UDv2Feat.CASE_VOC);
 
-		if (xpostag.matches("a....n.*|v..p......n.*")) res.add(UDv2Feat.DEFINITE_IND);
+		if (xpostag.matches("a...n.*|v..p......n.*")) res.add(UDv2Feat.DEFINITE_IND);
 		if (isLatgalian &&
 				xpostag.matches("mo.*") && lemma.matches("(treš|catūrt|pīkts|sasts|septeits|ostoit|deveit)[sa]"))
 			res.add(UDv2Feat.DEFINITE_IND);
 		else if (xpostag.matches("mo.*") && lemma.matches("(treš|ceturt|piekt|sest|septīt|astot|devīt)[sa]"))
 			res.add(UDv2Feat.DEFINITE_IND);
-		if (xpostag.matches("a....y.*|v..p......y.*")) res.add(UDv2Feat.DEFINITE_DEF);
+		if (xpostag.matches("a...y.*|v..p......y.*")) res.add(UDv2Feat.DEFINITE_DEF);
 		if (isLatgalian &&
 				xpostag.matches("mo.*") && !lemma.matches("(treš|catūrt|pīkts|sasts|septeits|ostoit|deveit)[sa]"))
 			res.add(UDv2Feat.DEFINITE_DEF);
@@ -57,9 +57,9 @@ public class FeatsLogic
 			res.add(UDv2Feat.DEFINITE_DEF);
 
 		//if (xpostag.matches("a.....p.*|rp.*|v.ypd.*")) res.add(UDv2Feat.DEGREE_POS);
-		if (xpostag.matches("a.....p.*|v..pd......p.*|rp.*|mo.*")) res.add(UDv2Feat.DEGREE_POS);
-		if (xpostag.matches("a.....c.*|v..pd......c.*|rc.*")) res.add(UDv2Feat.DEGREE_CMP);
-		if (xpostag.matches("a.....s.*|v..pd......s.*|rs.*")) res.add(UDv2Feat.DEGREE_SUP);
+		if (xpostag.matches("a....p.*|v..pd......p.*|rp.*|mo.*")) res.add(UDv2Feat.DEGREE_POS);
+		if (xpostag.matches("a....c.*|v..pd......c.*|rc.*")) res.add(UDv2Feat.DEGREE_CMP);
+		if (xpostag.matches("a....s.*|v..pd......s.*|rs.*")) res.add(UDv2Feat.DEGREE_SUP);
 		// Pathological cases like "pirmākais un vispirmākais" are not represented.
 
 		// Inflectional features: verbal
@@ -92,30 +92,30 @@ public class FeatsLogic
 		if (xpostag.matches("v..pd...ap.*")) res.add(UDv2Feat.ASPECT_IMP);
 		if (xpostag.matches("v..pd....s.*")) res.add(UDv2Feat.ASPECT_PERF);
 
-		if (xpostag.matches("v..[^p].....a.*|v..p....a.*")) res.add(UDv2Feat.VOICE_ACT);
+		if (xpostag.matches("v..[^p]....a.*|v..p....a.*")) res.add(UDv2Feat.VOICE_ACT);
 		if (isLatgalian &&
 				xpostag.matches("a.*") && lemma.matches(".*?ūš[sa]"))
 			res.add(UDv2Feat.VOICE_ACT); // Some deverbal adjectives slip unmarked.
 		else if (xpostag.matches("a.*") && lemma.matches(".*?oš[sa]"))
 			res.add(UDv2Feat.VOICE_ACT); // Some deverbal adjectives slip unmarked.
-		if (xpostag.matches("v..[^p].....p.*|v..p....p.*")) res.add(UDv2Feat.VOICE_PASS); // Some deverbal adjectives slip unmarked.
+		if (xpostag.matches("v..[^p]....p.*|v..p....p.*")) res.add(UDv2Feat.VOICE_PASS); // Some deverbal adjectives slip unmarked.
 
 		if (xpostag.matches("v..i.*")) res.add(UDv2Feat.EVIDENT_FH);
 		if (xpostag.matches("v..r.*")) res.add(UDv2Feat.EVIDENT_NFH);
 
-		if (xpostag.matches("p.1.*|v..[^p]...1.*")) res.add(UDv2Feat.PERSON_1);
+		if (xpostag.matches("p.1.*|v..[^p]..1.*")) res.add(UDv2Feat.PERSON_1);
 		if (isLatgalian &&
 				xpostag.matches("a.*") && lemma.matches("(mun|myus)ejs"))
 			res.add(UDv2Feat.PERSON_1);
 		else if (xpostag.matches("a.*") && lemma.matches("(man|mūs)ēj(s|ais)"))
 			res.add(UDv2Feat.PERSON_1);
-		if (xpostag.matches("p.2.*|v..[^p]...2.*")) res.add(UDv2Feat.PERSON_2);
+		if (xpostag.matches("p.2.*|v..[^p]..2.*")) res.add(UDv2Feat.PERSON_2);
 		if (isLatgalian &&
 				xpostag.matches("a.*") && lemma.matches("(tov|jius)ejs"))
 			res.add(UDv2Feat.PERSON_2);
 		else if (xpostag.matches("a.*") && lemma.matches("(tav|jūs)ēj(s|ais)"))
 			res.add(UDv2Feat.PERSON_2);
-		if (xpostag.matches("p.3.*|v..[^p]...3.*")) res.add(UDv2Feat.PERSON_3);
+		if (xpostag.matches("p.3.*|v..[^p]..3.*")) res.add(UDv2Feat.PERSON_3);
 		if (isLatgalian &&
 				xpostag.matches("a.*") && lemma.matches("vinejs"))
 			res.add(UDv2Feat.PERSON_3);
@@ -123,14 +123,14 @@ public class FeatsLogic
 			res.add(UDv2Feat.PERSON_3);
 
 		// Minimal annotations, for nominals manual labor is needed.
-		if (xpostag.matches("v..[^p]......n.*")) res.add(UDv2Feat.POLARITY_POS);
+		if (xpostag.matches("v..[^p].....n.*")) res.add(UDv2Feat.POLARITY_POS);
 		if (xpostag.matches("v..p........n.*")) res.add(UDv2Feat.POLARITY_POS);
 		if (isLatgalian &&
 				xpostag.matches("q.*") && lemma.matches("nui|jā|da"))
 			res.add(UDv2Feat.POLARITY_POS);
 		else if (xpostag.matches("q.*") && lemma.matches("jā"))
 			res.add(UDv2Feat.POLARITY_POS);
-		if (xpostag.matches("v..[^p]......y.*")) res.add(UDv2Feat.POLARITY_NEG);
+		if (xpostag.matches("v..[^p].....y.*")) res.add(UDv2Feat.POLARITY_NEG);
 		if (xpostag.matches("v..p........y.*")) res.add(UDv2Feat.POLARITY_NEG);
 		if (isLatgalian &&
 				xpostag.matches("q.*") && lemma.matches("n[āa]"))

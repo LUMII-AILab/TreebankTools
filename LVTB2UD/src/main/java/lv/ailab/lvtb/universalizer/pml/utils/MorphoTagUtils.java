@@ -16,14 +16,14 @@ public class MorphoTagUtils {
 		//// Word tags and first parts of phrase tags
 		// Nouns: POS+, Type+, Gender-, Number-, Case+, Declension-
 		tag = tag.replaceFirst("^(n.)..(.).(.*)$", "$1__$2_$3");
-		// Verbs: POS+, Type+, Reflexive-, Mood+, Tense+, Transitivity-, Conjugation-, Person-, Number-, Voice+, Negation-
-		tag = tag.replaceFirst("^(v.).([^p].)....(.).(.*)$", "$1_$2____$3_$4");
+		// Verbs: POS+, Type+, Reflexive-, Mood+, Tense+, Conjugation-, Person-, Number-, Voice+, Negation-
+		tag = tag.replaceFirst("^(v.).([^p].)...(.).(.*)$", "$1_$2___$3_$4");
 		// Participles: POS+, Type+, Reflexive-, Mood+, Declinability+, Gender-, Number-, Case+, Voice+, Tense+, Definiteness-, Degree-, Negation-
 		tag = tag.replaceFirst("^(v.).(p.)..(...)...(.*)$", "$1_$2__$3___$4");
-		// Adjectives: POS+, Type-, Gender-, Number-, Case+, Definiteness-, Degree-
-		tag = tag.replaceFirst("^(a)...(.)..(.*)$", "$1___$2__$3");
+		// Adjectives: POS+, Gender-, Number-, Case+, Definiteness-, Degree-
+		tag = tag.replaceFirst("^(a)..(.)..(.*)$", "$1__$2__$3");
 		// Numerals: POS+, Type+, Composition-, Gender-, Number-, Case+
-		tag = tag.replaceFirst("^(m.)...(.*)$", "$1___$2");
+		tag = tag.replaceFirst("^(m.)..(.*)$", "$1__$2");
 		// Pronouns: POS+, Type+, Person, Gender, Number, Case, Negation-
 		tag = tag.replaceFirst("^(p.)...(.).(.*)$", "$1___$2_$3");
 		// Adverbials: POS+, Degree-, Prepositional adverb+
@@ -61,15 +61,15 @@ public class MorphoTagUtils {
 	}
 
 	/**
-	 * In morphological tag find the letter denoting case (5th for nouns and
-	 * adjectives, 6th for numerals and pronouns, 8th for participles).
+	 * In morphological tag find the letter denoting case (4th for adjectives,
+	 * 5th for nouns and numerals, 6th for pronouns, 8th for participles).
 	 * @param tag	morphological tag from Latvian tagset
 	 * @return	appropriate letter or null if nothing found
 	 */
 	public static String getCaseLetterFromTag (String tag)
 	{
 		if (tag == null || tag.isEmpty()) return null;
-		Matcher m = Pattern.compile("([na].{3}|[mp].{4}|v..p.{3})(.).*").matcher(tag);
+		Matcher m = Pattern.compile("(a..|[nm].{3}|p.{4}|v..p.{3})(.).*").matcher(tag);
 		String caseLetter = null;
 		if (m.matches())
 			caseLetter = m.group(2);

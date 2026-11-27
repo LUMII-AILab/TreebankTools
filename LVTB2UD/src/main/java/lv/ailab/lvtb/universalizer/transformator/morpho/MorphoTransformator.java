@@ -61,7 +61,7 @@ public class MorphoTransformator {
 			boolean paragraphChange = false;
 			if (prevW != null && currentWs != null && !currentWs.isEmpty())
 			{
-				PmlWNode nextW = currentWs.get(0);
+				PmlWNode nextW = currentWs.getFirst();
 				String prevId = prevW.getId();
 				String nextId = nextW.getId();
 				Boolean tempChange = PmlIdUtils.isParaBorderBetween(prevId, nextId);
@@ -76,7 +76,7 @@ public class MorphoTransformator {
 			previousToken = transformCurrentNode(current, previousToken, paragraphChange);
 
 			if (currentWs != null && !currentWs.isEmpty())
-				prevW = currentWs.get(currentWs.size() - 1);
+				prevW = currentWs.getLast();
 			prevOrd = currentOrd;
 		}
 		if (params.ADD_NODE_IDS && params.SPLIT_NONEMPTY_ELLIPSIS) cleanupIds();
@@ -226,14 +226,14 @@ public class MorphoTransformator {
 		if (formChanges == null) formChanges = new HashSet<>();
 		List<PmlWNode> wNodes = mNode.getWs();
 		boolean noSpaceAfter = wNodes != null && !wNodes.isEmpty() &&
-				wNodes.get(wNodes.size() - 1).noSpaceAfter();
+				wNodes.getLast().noSpaceAfter();
 
 		Token res = makeNewToken(
 				previousToken == null ? 1 : previousToken.idBegin + 1, 0,
 				lvtbAId, mForm, mLemma, lvtbTag, true);
 		if (noSpaceAfter) res.addMisc(MiscKeys.SPACE_AFTER, MiscValues.NO);
 		if (paragraphChange || wNodes != null && wNodes.size() > 1 &&
-				hasParaChange(wNodes.get(0), wNodes.get(wNodes.size() -1)))
+				hasParaChange(wNodes.getFirst(), wNodes.getLast()))
 			res.addMisc(MiscKeys.NEW_PAR, MiscValues.YES);
 		//	Add note to misc field if retokenization has been done.
 		// This happens if word is split between rows.
@@ -283,7 +283,7 @@ public class MorphoTransformator {
 		String lvtbTag = mNode.getTag();
 		List<PmlWNode> wNodes = mNode.getWs();
 		boolean noSpaceAfter = wNodes != null && !wNodes.isEmpty() &&
-				wNodes.get(wNodes.size() - 1).noSpaceAfter();
+				wNodes.getLast().noSpaceAfter();
 
 		Token res =  makeNewToken(
 				previousToken == null ? 1 : previousToken.idBegin + 1, 0,
@@ -292,7 +292,7 @@ public class MorphoTransformator {
 		res.feats.add(UDv2Feat.TYPO_YES);
 		if (noSpaceAfter) res.addMisc(MiscKeys.SPACE_AFTER, MiscValues.NO);
 		if (paragraphChange || wNodes != null && wNodes.size() > 1 &&
-				hasParaChange(wNodes.get(0), wNodes.get(wNodes.size() -1)))
+				hasParaChange(wNodes.getFirst(), wNodes.getLast()))
 			res.addMisc(MiscKeys.NEW_PAR, MiscValues.YES);
 
 		return res;
@@ -321,7 +321,7 @@ public class MorphoTransformator {
 		String source = mNode.getSourceString();
 		List<PmlWNode> wNodes = mNode.getWs();
 		boolean noSpaceAfter = wNodes != null && !wNodes.isEmpty() &&
-				wNodes.get(wNodes.size() - 1).noSpaceAfter();
+				wNodes.getLast().noSpaceAfter();
 
 		Token res = makeNewToken(
 				previousToken == null ? 1 : previousToken.idBegin + 1, 0,
@@ -339,7 +339,7 @@ public class MorphoTransformator {
 					"Node \"%s\" with form \"%s\" and source \"%s\" has ignored form_change=spacing",
 					lvtbAId, mForm, source));
 		if (paragraphChange || wNodes != null && wNodes.size() > 1 &&
-				hasParaChange(wNodes.get(0), wNodes.get(wNodes.size() -1)))
+				hasParaChange(wNodes.getFirst(), wNodes.getLast()))
 			res.addMisc(MiscKeys.NEW_PAR, MiscValues.YES);
 
 		return res;
@@ -444,7 +444,7 @@ public class MorphoTransformator {
 		String source = mNode.getSourceString();
 		List<PmlWNode> wNodes = mNode.getWs();
 		boolean noSpaceAfter = wNodes != null && !wNodes.isEmpty() &&
-				wNodes.get(wNodes.size() - 1).noSpaceAfter();
+				wNodes.getLast().noSpaceAfter();
 
 		String lastPart = source.substring(mForm.length()).trim();
 
@@ -463,7 +463,7 @@ public class MorphoTransformator {
 				lvtbAId, lastPart, null, "z_", false);
 		nextToken.addMisc(MiscKeys.CORRECTION_TYPE, MiscValues.REM_PUNCT);//nextToken.misc.add("CorrectionType=RemovedPunctuation");
 		if (noSpaceAfter || wNodes != null && wNodes.size() > 1 &&
-				hasParaChange(wNodes.get(0), wNodes.get(wNodes.size() -1)))
+				hasParaChange(wNodes.getFirst(), wNodes.getLast()))
 			nextToken.addMisc(MiscKeys.SPACE_AFTER, MiscValues.NO); //nextToken.misc.add("SpaceAfter=No");
 		nextToken.setHead(
 				previousToken, UDv2Relations.PUNCT, true, true,
@@ -498,7 +498,7 @@ public class MorphoTransformator {
 		if (formChanges == null) formChanges = new HashSet<>();
 		List<PmlWNode> wNodes = mNode.getWs();
 		boolean noSpaceAfter = wNodes != null && !wNodes.isEmpty() &&
-				wNodes.get(wNodes.size() - 1).noSpaceAfter();
+				wNodes.getLast().noSpaceAfter();
 
 		Matcher m = Pattern.compile("(.*?)([-,.]+)").matcher(source);
 		if (m.matches() && formChanges.contains(LvtbFormChange.SPELL)
@@ -523,7 +523,7 @@ public class MorphoTransformator {
 					lvtbAId, lastPart, null, "z_", false);
 			nextToken.addMisc(MiscKeys.CORRECTION_TYPE, MiscValues.REM_PUNCT);//nextToken.misc.add("CorrectionType=RemovedPunctuation");
 			if (wNodes != null && wNodes.size() > 1 &&
-					hasParaChange(wNodes.get(0), wNodes.get(wNodes.size() -1)))
+					hasParaChange(wNodes.getFirst(), wNodes.getLast()))
 				nextToken.addMisc(MiscKeys.NEW_PAR, MiscValues.YES);//nextToken.misc.add("NewPar=Yes");
 			if (noSpaceAfter) nextToken.addMisc(MiscKeys.SPACE_AFTER, MiscValues.NO);//nextToken.misc.add("SpaceAfter=No");
 			nextToken.setHead(previousToken, UDv2Relations.PUNCT, true,
@@ -561,7 +561,7 @@ public class MorphoTransformator {
 		String lvtbTag = mNode.getTag();
 		List<PmlWNode> wNodes = mNode.getWs();
 		boolean noSpaceAfter = wNodes != null && !wNodes.isEmpty() &&
-				wNodes.get(wNodes.size() - 1).noSpaceAfter();
+				wNodes.getLast().noSpaceAfter();
 
 		LinkedList<PmlWNode> unprocessedWs = new LinkedList<>();
 		unprocessedWs.addAll(wNodes);
@@ -632,7 +632,7 @@ public class MorphoTransformator {
 		String source = mNode.getSourceString();
 		List<PmlWNode> wNodes = mNode.getWs();
 		boolean noSpaceAfter = wNodes != null && !wNodes.isEmpty() &&
-				wNodes.get(wNodes.size() - 1).noSpaceAfter();
+				wNodes.getLast().noSpaceAfter();
 
 		Token res = makeNewToken(
 				previousToken == null ? 1 : previousToken.idBegin + 1, 0,
@@ -650,7 +650,7 @@ public class MorphoTransformator {
 			res.addMisc(MiscKeys.CORRECT_SPACE_AFTER, MiscValues.YES);
 		}
 		if (paragraphChange || wNodes != null && wNodes.size() > 1 &&
-				hasParaChange(wNodes.get(0), wNodes.get(wNodes.size() -1)))
+				hasParaChange(wNodes.getFirst(), wNodes.getLast()))
 			res.addMisc(MiscKeys.NEW_PAR, MiscValues.YES);//res.misc.add("NewPar=Yes");
 
 		return res;
@@ -737,15 +737,16 @@ public class MorphoTransformator {
 	 * Return true if lemma matches one of for "standard" auxiliary verbs:
 	 * būt, tikt, tapt.
 	 * Since 2021-01-27 (prep for UDv2.8) "kļūt" is excluded.
+	 * FIXME: update this logic when linguists finalize "būt" tagging.
 	 */
 	public static boolean isTrueAux (String lemma, String tag, boolean isLatgalian)
 	{
 		if (lemma == null || tag == null) return false;
 		//return lemma.matches("(ne)?(būt|tikt|tapt|kļūt)"); // From UDv2.8 "kļūt" is not true aux
 		if (isLatgalian)
-			return (lemma.matches("byut") && tag.matches("vc.*")) ||
+			return (lemma.matches("byut") && tag.matches("v[ac].*")) ||
 					(lemma.matches("tikt") && tag.matches("va.*"));
-		else return (lemma.matches("būt") && tag.matches("vc.*")) ||
+		else return (lemma.matches("būt") && tag.matches("v[ac].*")) ||
 				(lemma.matches("(tikt|tapt)") && tag.matches("va.*"));
 	}
 }
