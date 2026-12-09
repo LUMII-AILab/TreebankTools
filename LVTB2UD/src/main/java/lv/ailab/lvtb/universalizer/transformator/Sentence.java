@@ -212,8 +212,8 @@ public class Sentence
 				String partRedLemma = phrasePart.getReductionLemma();
 				String partTag = phrasePart.getAnyTag();
 				if (LvtbXTypes.XPRED.equals(phraseType) && LvtbRoles.AUXVERB.equals(partRole)
-						&& ((phrasePart.getM() != null && MorphoTransformator.isTrueAux(partLemma, partTag, IS_LATGALIAN))
-							|| MorphoTransformator.isTrueAux(partRedLemma, partTag, IS_LATGALIAN)))
+						&& ((phrasePart.getM() != null && MorphoTransformator.isTrueUdAux(partLemma, partTag, IS_LATGALIAN))
+							|| MorphoTransformator.isTrueUdAux(partRedLemma, partTag, IS_LATGALIAN)))
 					continue;
 				// Do not add coordination conjunctions and punctuation.
 				if (LvtbCoordTypes.CRDPARTS.equals(phraseType) && !LvtbRoles.CRDPART.equals(partRole))

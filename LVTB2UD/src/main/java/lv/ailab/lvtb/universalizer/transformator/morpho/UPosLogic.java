@@ -30,7 +30,6 @@ public class UPosLogic
 		if (uposFromTez != null && !uposFromTez.isEmpty()) return UDv2PosTag.valueOf(uposFromTez);
 		else if (xpostag.matches("nc.*")) return UDv2PosTag.NOUN; // Or sometimes SCONJ
 		else if (xpostag.matches("np.*")) return UDv2PosTag.PROPN;
-		// FIXME: update this logic when linguists finalize "būt" tagging.
 		else if (xpostag.matches("v[c].*") && !isLatgalian && lemma.matches("būt")) return UDv2PosTag.AUX;
 		else if (xpostag.matches("v[c].*") && isLatgalian && lemma.matches("byut")) return UDv2PosTag.AUX;
 		//else if (xpostag.matches("v[t].*") && lemma.matches("(ne)?(kļūt|tikt|tapt)")) return UDv2PosTag.AUX; // for UDv2.8 "kļūt" is not AUX anymore

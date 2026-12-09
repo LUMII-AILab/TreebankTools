@@ -739,7 +739,7 @@ public class MorphoTransformator {
 	 * Since 2021-01-27 (prep for UDv2.8) "kļūt" is excluded.
 	 * FIXME: update this logic when linguists finalize "būt" tagging.
 	 */
-	public static boolean isTrueAux (String lemma, String tag, boolean isLatgalian)
+	public static boolean isTrueUdAux(String lemma, String tag, boolean isLatgalian)
 	{
 		if (lemma == null || tag == null) return false;
 		//return lemma.matches("(ne)?(būt|tikt|tapt|kļūt)"); // From UDv2.8 "kļūt" is not true aux

@@ -230,6 +230,10 @@ public class PhrasePartDepLogic
 
 		if (phraseType.equals(LvtbXTypes.XPRED))
 		{
+			// Since moving to Tagset 2027, auxiliary verbs should always be
+			// annotated with va.* tag and copulas with vc.*, so there is no
+			// need for determining copulas based on xPred tag, but LVTB
+			// understanding of copulas is still wider than UD.
 			if (lvtbRole.equals(LvtbRoles.AUXVERB))
 			{
 				// Determine properties of this AUXVERB: is it standard aux or no,
@@ -238,24 +242,27 @@ public class PhrasePartDepLogic
 				String lemma = morfo == null ? null : morfo.getLemma();
 				String redLemma = aNode.getReductionLemma();
 				String tag = aNode.getAnyTag();
-				boolean ultimateAux = MorphoTransformator.isTrueAux(lemma, tag, isLatgalian) ||
-						MorphoTransformator.isTrueAux(redLemma, tag, isLatgalian);
-				boolean nominal = false;
+				boolean ultimateAux = MorphoTransformator.isTrueUdAux(lemma, tag, isLatgalian) ||
+						MorphoTransformator.isTrueUdAux(redLemma, tag, isLatgalian);
+				//boolean nominal = false;
 				boolean passive = false;
 				if (subTag.startsWith("pass"))
 					passive = true;
-				else if (subTag.startsWith("subst") || subTag.startsWith("adj") ||
+				//else if (subTag.startsWith("subst") || subTag.startsWith("adj") ||
+				//		subTag.startsWith("pronom") || subTag.startsWith("adv") ||
+				//		subTag.startsWith("inf") || subTag.startsWith("num"))
+				//		//nominal = true;
+				else if (!(subTag.startsWith("act") ||
+						subTag.startsWith("subst") || subTag.startsWith("adj") ||
 						subTag.startsWith("pronom") || subTag.startsWith("adv") ||
-						subTag.startsWith("inf") || subTag.startsWith("num"))
-						nominal = true;
-				else if (!subTag.startsWith("act"))
+						subTag.startsWith("inf") || subTag.startsWith("num")))
 					StandardLogger.l.doInsentenceWarning(String.format(
 							"xPred \"%s\" has a problematic tag \"%s\".",
-							phraseNode.getParent().getId(), phraseTag));
+							phraseNode.getParent().getId(), phraseTag)); // auxverbs shouldn't be in modal/phasal xPreds
 
 				if (passive && ultimateAux)
 					return Tuple.of(UDv2Relations.AUX_PASS, null);
-				else if (nominal && ultimateAux)
+				else if (tag.matches("vc.*") && ultimateAux)
 					return Tuple.of(UDv2Relations.COP, null);
 				else if (ultimateAux) return Tuple.of(UDv2Relations.AUX, null);
 			}
