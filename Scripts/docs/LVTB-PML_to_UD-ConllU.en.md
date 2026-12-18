@@ -66,7 +66,7 @@ mv -f data/conll-u/fold/* data/fold/ && rm -rf data/conll-u/fold
 4. Take `./data/skip/c70-Cairo.conllu`, copy to repository folder `UD_Latvian-Cairo` and rename it to `lv_cairo-ud-test.conllu`
 ```
 cp data/skip/c70-Cairo.conllu data/fold/lv_cairo-ud-test.conllu
-cp data/skip/c70-Cairo.conllu ../../UD/UD_Latgalian-Cairo/lv_cairo-ud-test.conllu
+cp data/skip/c70-Cairo.conllu ../../UD/UD_Latvian-Cairo/lv_cairo-ud-test.conllu
 ```
 5. Or, for Latgalian, take the only file in `conll-u` folder, that is, `ltg-Cairo.conllu`, copy to repository folder `UD_Latgalian-Cairo` and rename it to `ltg_cairo-ud-test.conllu`
 `cp data/conll-u/ltg-Cairo.conllu ../../UD/UD_Latgalian-Cairo/ltg_cairo-ud-test.conllu`
@@ -111,6 +111,11 @@ Lets assume that next to `tools` folder are UD repository folders `UD_Latvian-LV
     ```
     perl conllu-stats.pl < lv_lvtb-ud-tb.conllu > stats.xml ;\
     mv -f stats.xml ../UD_Latvian-LVTB/
+    ```
+    - For Latgalian from `UD_Latgalian-Cairo` repo directly
+    ```
+    perl conllu-stats.pl ../UD_Latgalian-Cairo/ltg_cairo-ud-test.conllu > stats.xml ;\
+    mv -f stats.xml ../UD_Latgalian-Cairo/
     ```
 4. Update UD readme with new TDT sentence counts and numbers in the first paragraph.
 

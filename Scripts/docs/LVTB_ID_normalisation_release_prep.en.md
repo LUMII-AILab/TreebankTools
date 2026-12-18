@@ -44,7 +44,9 @@ mkdir -p ./logs ;\
 find ./data/normalizedIds/ -name '*.log' -exec mv -t ./logs {} + ;\
 echo "Check for errors in terminal and ./data/normalizedIds-errs!"
 ```
-Piezīme: `find ./data/normalizedIds/ -name '*.log' -exec mv -t ./logs {} +` var aizstāt ar `mv ./data/normalizedIds/*.log ./logs`, ja netraucē, ka logu trūkuma gadījumā parādās brīdinājums.
+Note: `find ./data/normalizedIds/ -name '*.log' -exec mv -t ./logs {} +` can be substituted with `mv ./data/normalizedIds/*.log ./logs`, but that gives warning for missing logs even though missing logs in this step just mean that there was nothing worth logging for that file.
+
+Note #2: Warning `Deep recursion on subroutine "XML::Simple::value_to_xml" at [..]/XML/Simple.pm line 1594.` for files `n136` and `p18354-p5` is to be expected (untill NormalizeIds script is ported to libxml) due to perl being obnoxious and that particular file containing some legal text with very, very deep XML tree structure.
 
 
 ## Finish
